@@ -1,10 +1,16 @@
-# Grading of the v1 test, sealed copy (provisional until the second copy is compared)
+# Grading of the v1 test, sealed copy (SUPERSEDED: not the graded run)
+
+> **Status, 8 December 2026 (later):** the second copy has been read. It validated first (01:32 UTC vs
+> about 08:18 UTC), so by the frozen run rule it is the graded run, and its six verdicts are all
+> INCONCLUSIVE. Every verdict below differs from it, so under the rule all six are **unstable and not
+> claimed**. See `GRADING-2026-12-08-v1-run-rule-applied.md`. The numbers below are kept unchanged as the
+> replication record.
 
 MV2, Munim, Inc. (mv2@munimtech.com). Text CC BY 4.0, code Apache-2.0. Graded on 8 December 2026 by AI
 agents working in MV2's name, by the frozen rules of `PREREGISTRATION.md` (22 November 2026) and the run
 rule `NOTE-2026-12-05-dr4day-run-rule.md`. No human expert has checked this yet.
 
-## Status of this grading
+## Status of this grading (as first written)
 
 The run rule says the graded run is whichever of two copies validates first: the sealed job
 `near-misses-dr4day-v2` or the Inspiron unit `mv2-dr4day`. If they disagree on a verdict, that
@@ -67,6 +73,9 @@ in both families), not by detection rates.
   Prior-work check against the DPAC 10-pc paper (EQ Peg is within 10 pc) still to do.
 * GJ 3512 b and c (repo gj3512-giants-dr4): TRUE_MASS_MEASURED (b 0.57 MJ, c 0.455 MJ). GJ 3512 is
   among the 19 stars with orbital motion in arXiv:2612.03619, so not a first either.
+
+(The same run rule covers these steps; whether the Inspiron copy agrees on them is part of the pending
+collection.)
 
 ## Prior work checked (8 December 2026)
 
