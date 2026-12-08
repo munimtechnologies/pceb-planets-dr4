@@ -1,0 +1,34 @@
+{
+ "job": "pceb-etv2-v2",
+ "started": "2026-12-08T04:35:03Z",
+ "attempts": [
+  {
+   "attempt": 1,
+   "exit": 0,
+   "finished": "2026-12-08T04:44:22Z",
+   "statuses": {
+    "htcas": "ok",
+    "oycar": "ok",
+    "sdss1435": "ok",
+    "uzfor_outer": "ok",
+    "v2051oph": "ok",
+    "v470cam_inner": "ok",
+    "v471tau": "ok"
+   },
+   "all_ok": true
+  }
+ ],
+ "graded_attempt": 1,
+ "public_commits": {
+  "gj3512-giants-dr4": "d22c9588658932bdf9a49ded33df31ef893b6a6f 2026-11-22T14:39:55-05:00",
+  "proxima-c-dr4": "7c7cdc7a98b89b4e94fc4eeb6c8187464014a3cd 2026-11-25T01:25:30-05:00",
+  "radio-planets-dr4": "bb0455707b945bd2a45caeaa8f2e97213359848d 2026-11-22T14:40:08-05:00",
+  "pceb-planets-dr4": "c1909b390e4b6066fbeb4b8ad3f4bd2ca7fba86c 2026-12-07T21:21:05-05:00"
+ },
+ "tests_exit": {
+  "test_etv": 0,
+  "test_etv2": 0
+ },
+ "finished": "2026-12-08T04:44:22Z",
+ "outcome": "DONE"
+}

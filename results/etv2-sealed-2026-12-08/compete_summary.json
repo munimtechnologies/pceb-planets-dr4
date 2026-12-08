@@ -1,0 +1,78 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "pceb-etv2-v2",
+ "id": "9150e9372100",
+ "field": "near-misses",
+ "run": "20261208T002708Z-near-misses",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-08T04:35:02.450189+00:00",
+ "finished_at": "2026-12-08T04:45:42.271312+00:00",
+ "duration_seconds": 639,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 720
+ },
+ "peak_memory_gb": 0.08,
+ "network": {
+  "setup": null,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "run-01-python",
+   "cmd": "python gate_and_run.py /out /data",
+   "exit": 0,
+   "seconds": 559
+  }
+ ],
+ "out_files": [
+  "public_commit.txt",
+  "run1.log",
+  "tests.txt",
+  "try1/injections_htcas.csv",
+  "try1/injections_oycar.csv",
+  "try1/injections_sdss1435.csv",
+  "try1/injections_uzfor_outer.csv",
+  "try1/injections_v2051oph.csv",
+  "try1/injections_v470cam_inner.csv",
+  "try1/injections_v471tau.csv",
+  "try1/periodogram_htcas.csv",
+  "try1/periodogram_oycar.csv",
+  "try1/periodogram_sdss1435.csv",
+  "try1/periodogram_uzfor_outer.csv",
+  "try1/periodogram_v2051oph.csv",
+  "try1/periodogram_v470cam_inner.csv",
+  "try1/periodogram_v471tau.csv",
+  "try1/points_htcas.csv",
+  "try1/points_oycar.csv",
+  "try1/points_sdss1435.csv",
+  "try1/points_uzfor.csv",
+  "try1/points_v2051oph.csv",
+  "try1/points_v470cam.csv",
+  "try1/points_v471tau.csv",
+  "try1/results_htcas.json",
+  "try1/results_oycar.json",
+  "try1/results_sdss1435.json",
+  "try1/results_uzfor_outer.json",
+  "try1/results_v2051oph.json",
+  "try1/results_v470cam_inner.json",
+  "try1/results_v471tau.json",
+  "try1/summary_etv.json",
+  "wrapper_summary.json"
+ ],
+ "out_files_total": 33,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-01-python stdout] 2026-12-08T04:35:04Z GATE_OPEN try 1\n2026-12-08T04:35:25Z tests exit {'test_etv': 0, 'test_etv2': 0}\n2026-12-08T04:44:22Z attempt 1 exit 0 all_ok True {'htcas': 'ok', 'oycar': 'ok', 'sdss1435': 'ok', 'uzfor_outer': 'ok', 'v2051oph': 'ok', 'v470cam_inner': 'ok', 'v471tau': 'ok'}\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261208T002708Z-near-misses\\compete\\pceb-etv2)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-pceb-etv2, kept for later jobs)"
+ },
+ "note": ""
+}

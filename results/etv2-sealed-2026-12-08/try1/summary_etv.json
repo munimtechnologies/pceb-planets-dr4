@@ -1,0 +1,54 @@
+{
+ "project": "pceb-planets-dr4",
+ "version": "0.1.0",
+ "validated_flag": false,
+ "verdicts": {
+  "v471tau": "INCONCLUSIVE",
+  "htcas": "INCONCLUSIVE",
+  "oycar": "INCONCLUSIVE",
+  "v2051oph": "INCONCLUSIVE",
+  "sdss1435": "INCONCLUSIVE",
+  "uzfor_outer": "INCONCLUSIVE",
+  "v470cam_inner": "INCONCLUSIVE"
+ },
+ "a0_pred_mas": {
+  "v471tau": 5.872154103531171,
+  "htcas": 1.1090926482974932,
+  "oycar": 0.6547176356638558,
+  "v2051oph": 0.5404661187312103,
+  "sdss1435": 0.6343023043054831,
+  "uzfor_outer": 0.2811543009040839,
+  "v470cam_inner": 0.11386860733551563
+ },
+ "a0_95_exclusion_mas": {
+  "v471tau": {
+   "etv": 5.676415633413465,
+   "anyphase": 7.829538804708219
+  },
+  "htcas": {
+   "etv": null,
+   "anyphase": null
+  },
+  "oycar": {
+   "etv": 0.7365573401218377,
+   "anyphase": 0.6196434766104348
+  },
+  "v2051oph": {
+   "etv": null,
+   "anyphase": null
+  },
+  "sdss1435": {
+   "etv": 0.9514534564582247,
+   "anyphase": 0.8608388415574406
+  },
+  "uzfor_outer": {
+   "etv": null,
+   "anyphase": null
+  },
+  "v470cam_inner": {
+   "etv": 0.09489050611292967,
+   "anyphase": 0.1020072940713994
+  }
+ },
+ "runtime_s": 536.31778216362
+}

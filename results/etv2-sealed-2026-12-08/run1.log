@@ -1,0 +1,148 @@
+[    0.0s] v471tau source_id 43789772861265792
+[   24.0s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+43789772861265792&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/v471tau-epochs.csv']
+[   24.1s] v471tau rows 76 -> points 65 ({'transits': 76, 'kept': 65, 'too_few_ccd': 11, 'ccd_total': 760, 'ccd_used': 573})
+[   24.1s] v471tau base 5p: N=65 clipped=0 jitter=0.0563 mas plx=20.9555+-0.0194
+[   24.2s] v471tau S_obs=10.877 at P=7791.0 e=0.40 (grid 225)
+[   42.8s] v471tau thresholds gauss=19.718 perm=15.776 p=0.03398/0.02249
+[   43.6s] v471tau inj etv x0.05 (a0 0.294 mas) det=0.000 exc=0.545
+[   44.4s] v471tau inj etv x0.10 (a0 0.587 mas) det=0.055 exc=0.635
+[   45.2s] v471tau inj etv x0.25 (a0 1.468 mas) det=0.435 exc=0.805
+[   46.1s] v471tau inj etv x0.50 (a0 2.936 mas) det=0.740 exc=0.880
+[   46.8s] v471tau inj etv x1.00 (a0 5.872 mas) det=0.910 exc=0.955
+[   47.4s] v471tau inj etv x2.00 (a0 11.744 mas) det=0.975 exc=0.990
+[   48.2s] v471tau inj anyphase x0.05 (a0 0.294 mas) det=0.000 exc=0.505
+[   49.0s] v471tau inj anyphase x0.10 (a0 0.587 mas) det=0.035 exc=0.615
+[   49.8s] v471tau inj anyphase x0.25 (a0 1.468 mas) det=0.440 exc=0.820
+[   50.5s] v471tau inj anyphase x0.50 (a0 2.936 mas) det=0.695 exc=0.870
+[   51.3s] v471tau inj anyphase x1.00 (a0 5.872 mas) det=0.860 exc=0.935
+[   52.2s] v471tau inj anyphase x2.00 (a0 11.744 mas) det=0.950 exc=0.980
+[   52.3s] v471tau best P=7791.0 e=0.50 a0=0.7489+-0.3167 mas; ephemeris fit n/a
+[   52.3s] VERDICT v471tau INCONCLUSIVE
+[   52.3s] htcas source_id 426306363477869696
+[   62.8s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+426306363477869696&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[   73.2s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+426306363477869696&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[   83.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=426306363477869696&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[  106.3s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=426306363477869696&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/htcas-epochs.xml']
+[  106.5s] htcas rows 136 -> points 112 ({'transits': 136, 'kept': 112, 'too_few_ccd': 24, 'ccd_total': 1360, 'ccd_used': 990})
+[  106.5s] htcas base 5p: N=112 clipped=0 jitter=0.0877 mas plx=7.0379+-0.0356
+[  106.8s] htcas S_obs=4.266 at P=7700.0 e=0.40 (grid 225)
+[  131.0s] htcas thresholds gauss=18.715 perm=19.061 p=0.4423/0.4318
+[  132.2s] htcas inj etv x0.05 (a0 0.055 mas) det=0.000 exc=0.450
+[  133.4s] htcas inj etv x0.10 (a0 0.111 mas) det=0.000 exc=0.560
+[  134.6s] htcas inj etv x0.25 (a0 0.277 mas) det=0.000 exc=0.595
+[  136.2s] htcas inj etv x0.50 (a0 0.555 mas) det=0.000 exc=0.565
+[  137.5s] htcas inj etv x1.00 (a0 1.109 mas) det=0.005 exc=0.750
+[  138.7s] htcas inj etv x2.00 (a0 2.218 mas) det=0.315 exc=0.925
+[  140.0s] htcas inj anyphase x0.05 (a0 0.055 mas) det=0.000 exc=0.515
+[  141.2s] htcas inj anyphase x0.10 (a0 0.111 mas) det=0.000 exc=0.540
+[  142.3s] htcas inj anyphase x0.25 (a0 0.277 mas) det=0.000 exc=0.530
+[  143.5s] htcas inj anyphase x0.50 (a0 0.555 mas) det=0.000 exc=0.535
+[  144.7s] htcas inj anyphase x1.00 (a0 1.109 mas) det=0.015 exc=0.810
+[  146.0s] htcas inj anyphase x2.00 (a0 2.218 mas) det=0.280 exc=0.900
+[  146.1s] htcas best P=7700.0 e=0.50 a0=0.8203+-0.4281 mas; ephemeris fit n/a
+[  146.1s] VERDICT htcas INCONCLUSIVE
+[  146.1s] oycar source_id 5242787486412627072
+[  169.1s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+5242787486412627072&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/oycar-epochs.csv']
+[  169.1s] oycar rows 89 -> points 76 ({'transits': 89, 'kept': 76, 'too_few_ccd': 13, 'ccd_total': 890, 'ccd_used': 658})
+[  169.2s] oycar base 5p: N=76 clipped=0 jitter=0.0293 mas plx=10.9644+-0.0182
+[  169.3s] oycar S_obs=5.244 at P=3577.0 e=0.40 (grid 225)
+[  188.5s] oycar thresholds gauss=20.713 perm=17.882 p=0.3743/0.3403
+[  189.4s] oycar inj etv x0.05 (a0 0.033 mas) det=0.000 exc=0.515
+[  190.3s] oycar inj etv x0.10 (a0 0.065 mas) det=0.000 exc=0.605
+[  191.1s] oycar inj etv x0.25 (a0 0.164 mas) det=0.000 exc=0.630
+[  192.0s] oycar inj etv x0.50 (a0 0.327 mas) det=0.165 exc=0.850
+[  192.9s] oycar inj etv x1.00 (a0 0.655 mas) det=0.660 exc=0.945
+[  194.0s] oycar inj etv x2.00 (a0 1.309 mas) det=0.825 exc=0.985
+[  195.1s] oycar inj anyphase x0.05 (a0 0.033 mas) det=0.000 exc=0.580
+[  196.0s] oycar inj anyphase x0.10 (a0 0.065 mas) det=0.000 exc=0.550
+[  197.1s] oycar inj anyphase x0.25 (a0 0.164 mas) det=0.000 exc=0.720
+[  198.2s] oycar inj anyphase x0.50 (a0 0.327 mas) det=0.130 exc=0.825
+[  199.2s] oycar inj anyphase x1.00 (a0 0.655 mas) det=0.655 exc=0.965
+[  200.3s] oycar inj anyphase x2.00 (a0 1.309 mas) det=0.860 exc=0.990
+[  200.5s] oycar best P=3577.0 e=0.50 a0=0.1400+-0.0760 mas; ephemeris fit n/a
+[  200.5s] VERDICT oycar INCONCLUSIVE
+[  200.5s] v2051oph source_id 4111991385628196224
+[  211.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+4111991385628196224&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[  222.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+4111991385628196224&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[  246.2s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=4111991385628196224&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/v2051oph-epochs.csv']
+[  246.3s] v2051oph rows 69 -> points 65 ({'transits': 69, 'kept': 65, 'too_few_ccd': 4, 'ccd_total': 690, 'ccd_used': 576})
+[  246.3s] v2051oph base 5p: N=65 clipped=0 jitter=0.3263 mas plx=9.2938+-0.1042
+[  246.4s] v2051oph S_obs=28.104 at P=5516.0 e=0.40 (grid 225)
+[  262.9s] v2051oph thresholds gauss=18.530 perm=19.641 p=0.0004998/0.0004998
+[  263.8s] v2051oph inj etv x0.05 (a0 0.027 mas) det=1.000 exc=0.520
+[  264.8s] v2051oph inj etv x0.10 (a0 0.054 mas) det=1.000 exc=0.525
+[  265.7s] v2051oph inj etv x0.25 (a0 0.135 mas) det=1.000 exc=0.455
+[  266.6s] v2051oph inj etv x0.50 (a0 0.270 mas) det=1.000 exc=0.475
+[  267.5s] v2051oph inj etv x1.00 (a0 0.540 mas) det=1.000 exc=0.480
+[  268.3s] v2051oph inj etv x2.00 (a0 1.081 mas) det=1.000 exc=0.580
+[  269.0s] v2051oph inj anyphase x0.05 (a0 0.027 mas) det=1.000 exc=0.525
+[  270.1s] v2051oph inj anyphase x0.10 (a0 0.054 mas) det=1.000 exc=0.495
+[  271.0s] v2051oph inj anyphase x0.25 (a0 0.135 mas) det=1.000 exc=0.445
+[  271.8s] v2051oph inj anyphase x0.50 (a0 0.270 mas) det=1.000 exc=0.495
+[  272.7s] v2051oph inj anyphase x1.00 (a0 0.540 mas) det=1.000 exc=0.505
+[  273.8s] v2051oph inj anyphase x2.00 (a0 1.081 mas) det=1.000 exc=0.580
+[  273.9s] v2051oph best P=5516.0 e=0.50 a0=2.7365+-0.7278 mas; ephemeris fit n/a
+[  273.9s] VERDICT v2051oph INCONCLUSIVE
+[  273.9s] sdss1435 source_id 1486587588165368576
+[  284.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1486587588165368576&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[  310.4s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1486587588165368576&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/sdss1435-epochs.xml']
+[  310.6s] sdss1435 rows 129 -> points 113 ({'transits': 129, 'kept': 113, 'too_few_ccd': 16, 'ccd_total': 1290, 'ccd_used': 987})
+[  310.6s] sdss1435 base 5p: N=113 clipped=0 jitter=0.0724 mas plx=5.3927+-0.0458
+[  310.8s] sdss1435 S_obs=2.853 at P=3339.0 e=0.40 (grid 225)
+[  337.8s] sdss1435 thresholds gauss=19.598 perm=18.008 p=0.7356/0.7241
+[  338.9s] sdss1435 inj etv x0.05 (a0 0.032 mas) det=0.000 exc=0.515
+[  340.1s] sdss1435 inj etv x0.10 (a0 0.063 mas) det=0.000 exc=0.570
+[  341.5s] sdss1435 inj etv x0.25 (a0 0.159 mas) det=0.000 exc=0.665
+[  342.7s] sdss1435 inj etv x0.50 (a0 0.317 mas) det=0.000 exc=0.920
+[  344.1s] sdss1435 inj etv x1.00 (a0 0.634 mas) det=0.200 exc=0.945
+[  345.3s] sdss1435 inj etv x2.00 (a0 1.269 mas) det=0.675 exc=0.955
+[  346.7s] sdss1435 inj anyphase x0.05 (a0 0.032 mas) det=0.000 exc=0.555
+[  348.2s] sdss1435 inj anyphase x0.10 (a0 0.063 mas) det=0.000 exc=0.565
+[  349.5s] sdss1435 inj anyphase x0.25 (a0 0.159 mas) det=0.000 exc=0.670
+[  351.0s] sdss1435 inj anyphase x0.50 (a0 0.317 mas) det=0.000 exc=0.870
+[  352.3s] sdss1435 inj anyphase x1.00 (a0 0.634 mas) det=0.185 exc=0.925
+[  353.5s] sdss1435 inj anyphase x2.00 (a0 1.269 mas) det=0.645 exc=0.995
+[  353.6s] sdss1435 best P=3339.0 e=0.50 a0=0.1851+-0.1165 mas; ephemeris fit n/a
+[  353.6s] VERDICT sdss1435 INCONCLUSIVE
+[  353.6s] uzfor source_id 5084805635638179584
+[  381.4s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+5084805635638179584&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/uzfor-epochs.csv']
+[  381.5s] uzfor rows 148 -> points 128 ({'transits': 148, 'kept': 128, 'too_few_ccd': 20, 'ccd_total': 1480, 'ccd_used': 1125})
+[  381.5s] uzfor_outer base 5p: N=128 clipped=0 jitter=0.1235 mas plx=4.1799+-0.0480
+[  381.7s] uzfor_outer S_obs=8.813 at P=3780.0 e=0.40 (grid 225)
+[  414.3s] uzfor_outer thresholds gauss=19.903 perm=17.304 p=0.1124/0.09945
+[  415.9s] uzfor_outer inj etv x0.05 (a0 0.014 mas) det=0.000 exc=0.465
+[  417.4s] uzfor_outer inj etv x0.10 (a0 0.028 mas) det=0.000 exc=0.505
+[  419.0s] uzfor_outer inj etv x0.25 (a0 0.070 mas) det=0.000 exc=0.520
+[  420.8s] uzfor_outer inj etv x0.50 (a0 0.141 mas) det=0.000 exc=0.540
+[  422.5s] uzfor_outer inj etv x1.00 (a0 0.281 mas) det=0.000 exc=0.620
+[  424.4s] uzfor_outer inj etv x2.00 (a0 0.562 mas) det=0.165 exc=0.625
+[  425.9s] uzfor_outer inj anyphase x0.05 (a0 0.014 mas) det=0.000 exc=0.475
+[  427.4s] uzfor_outer inj anyphase x0.10 (a0 0.028 mas) det=0.000 exc=0.575
+[  428.9s] uzfor_outer inj anyphase x0.25 (a0 0.070 mas) det=0.000 exc=0.485
+[  430.5s] uzfor_outer inj anyphase x0.50 (a0 0.141 mas) det=0.000 exc=0.520
+[  432.0s] uzfor_outer inj anyphase x1.00 (a0 0.281 mas) det=0.005 exc=0.595
+[  433.7s] uzfor_outer inj anyphase x2.00 (a0 0.562 mas) det=0.195 exc=0.710
+[  433.8s] uzfor_outer best P=3780.0 e=0.50 a0=0.5928+-0.4195 mas; ephemeris fit n/a
+[  433.8s] VERDICT uzfor_outer INCONCLUSIVE
+[  433.8s] v470cam source_id 1102107819544067456
+[  444.3s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1102107819544067456&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[  454.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1102107819544067456&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: Remote end closed connection without response
+[  477.9s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1102107819544067456&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/v470cam-epochs.csv']
+[  478.0s] v470cam rows 153 -> points 146 ({'transits': 153, 'kept': 146, 'too_few_ccd': 7, 'ccd_total': 1530, 'ccd_used': 1275})
+[  478.0s] v470cam_inner base 5p: N=146 clipped=0 jitter=0.0549 mas plx=0.7545+-0.0202
+[  478.3s] v470cam_inner S_obs=2.640 at P=2439.5 e=0.40 (grid 225)
+[  514.5s] v470cam_inner thresholds gauss=20.483 perm=19.283 p=0.7961/0.8251
+[  516.4s] v470cam_inner inj etv x0.05 (a0 0.006 mas) det=0.000 exc=0.580
+[  518.2s] v470cam_inner inj etv x0.10 (a0 0.011 mas) det=0.000 exc=0.525
+[  519.9s] v470cam_inner inj etv x0.25 (a0 0.028 mas) det=0.000 exc=0.640
+[  521.7s] v470cam_inner inj etv x0.50 (a0 0.057 mas) det=0.000 exc=0.890
+[  523.5s] v470cam_inner inj etv x1.00 (a0 0.114 mas) det=0.320 exc=0.980
+[  525.4s] v470cam_inner inj etv x2.00 (a0 0.228 mas) det=0.870 exc=1.000
+[  527.1s] v470cam_inner inj anyphase x0.05 (a0 0.006 mas) det=0.000 exc=0.540
+[  528.8s] v470cam_inner inj anyphase x0.10 (a0 0.011 mas) det=0.000 exc=0.585
+[  530.6s] v470cam_inner inj anyphase x0.25 (a0 0.028 mas) det=0.000 exc=0.635
+[  532.4s] v470cam_inner inj anyphase x0.50 (a0 0.057 mas) det=0.000 exc=0.855
+[  534.2s] v470cam_inner inj anyphase x1.00 (a0 0.114 mas) det=0.335 exc=0.975
+[  536.1s] v470cam_inner inj anyphase x2.00 (a0 0.228 mas) det=0.860 exc=1.000
+[  536.3s] v470cam_inner best P=2009.0 e=0.50 a0=0.0402+-0.0312 mas; ephemeris fit n/a
+[  536.3s] VERDICT v470cam_inner INCONCLUSIVE

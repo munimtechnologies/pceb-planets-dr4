@@ -1,0 +1,338 @@
+{
+ "project": "pceb-planets-dr4",
+ "version": "0.1.0",
+ "target": "v470cam_inner",
+ "star": "v470cam",
+ "validated_flag": false,
+ "source_id": 1102107819544067456,
+ "source": {
+  "note": "given on the command line"
+ },
+ "counts": {
+  "transits": 153,
+  "kept": 146,
+  "too_few_ccd": 7,
+  "ccd_total": 1530,
+  "ccd_used": 1275
+ },
+ "claim": "V470 Cam (HS 0705+6700) companion (28.3 M_Jup, 2870 d)",
+ "published": {
+  "K_s": 71.96745511937165,
+  "P_days": 2870.0,
+  "e": 0.0,
+  "omega_deg": 0.0,
+  "inc_bin_deg": 90.0,
+  "a0_pred_mas": 0.11386860733551563,
+  "a0_band": [
+   0.045547442934206255,
+   0.36437954347365004
+  ],
+  "mass_mjup_coplanar": 28.29987843294481,
+  "ref": "Sale et al. 2020 (inner of two companions); values as tabulated by Baycroft, Triaud & Sahlmann 2026 (arXiv:2603.02198), Table 4"
+ },
+ "cfg": {
+  "n_null": 2000,
+  "fap": 0.001,
+  "scales": [
+   0.05,
+   0.1,
+   0.25,
+   0.5,
+   1.0,
+   2.0
+  ],
+  "n_inj": 200,
+  "families": [
+   "etv",
+   "anyphase"
+  ],
+  "clip": 5.0,
+  "min_transits": 30,
+  "seed": 20261202,
+  "n_phase": 12,
+  "e_grid": [
+   0.0,
+   0.2,
+   0.4
+  ],
+  "e_max": 0.5,
+  "n_P": 9,
+  "P_min": 2009.0,
+  "P_max": 3731.0,
+  "P_step": 215.25
+ },
+ "status": "ok",
+ "n_transits": 146,
+ "n_clipped": 0,
+ "jitter_mas": 0.05490462521021642,
+ "median_sigma_mas": 0.08707833197411222,
+ "span_years": 5.182089069423453,
+ "base_params": [
+  [
+   0.0042188247058211606,
+   0.00982616755116262
+  ],
+  [
+   -0.0016470482375424288,
+   0.013127395533892052
+  ],
+  [
+   0.7544962701257542,
+   0.02019845009539301
+  ],
+  [
+   -0.46868863543864925,
+   0.00748009186563576
+  ],
+  [
+   -7.649171584899688,
+   0.008567531409706487
+  ]
+ ],
+ "chi2_base": 140.9999999999998,
+ "n_grid": 225,
+ "S_obs": 2.6395472825446578,
+ "grid_best": {
+  "P": 2439.5,
+  "e": 0.4,
+  "Tp": 609.875
+ },
+ "threshold": 20.48296290271447,
+ "threshold_gauss": 20.48296290271447,
+ "threshold_perm": 19.28347673784915,
+ "p_gauss": 0.7961019490254873,
+ "p_perm": 0.8250874562718641,
+ "null_quantiles": {
+  "gauss": {
+   "0.5": 4.7067174752949645,
+   "0.9": 9.253022915269067,
+   "0.99": 14.87814474397621,
+   "0.999": 20.48296290271447
+  },
+  "perm": {
+   "0.5": 4.779854741405232,
+   "0.9": 9.79910117668584,
+   "0.99": 15.165978698768669,
+   "0.999": 19.28347673784915
+  }
+ },
+ "injections": [
+  {
+   "family": "etv",
+   "scale": 0.05,
+   "a0_mas": 0.005693430366775782,
+   "K_s": 3.5983727559685827,
+   "mass_mjup_at_P": 1.3766741343905378,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.58
+  },
+  {
+   "family": "etv",
+   "scale": 0.1,
+   "a0_mas": 0.011386860733551564,
+   "K_s": 7.1967455119371655,
+   "mass_mjup_at_P": 2.7573041717603752,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.525
+  },
+  {
+   "family": "etv",
+   "scale": 0.25,
+   "a0_mas": 0.028467151833878906,
+   "K_s": 17.991863779842912,
+   "mass_mjup_at_P": 6.923057757692642,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.64
+  },
+  {
+   "family": "etv",
+   "scale": 0.5,
+   "a0_mas": 0.05693430366775781,
+   "K_s": 35.983727559685825,
+   "mass_mjup_at_P": 13.946299787279594,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.89
+  },
+  {
+   "family": "etv",
+   "scale": 1.0,
+   "a0_mas": 0.11386860733551563,
+   "K_s": 71.96745511937165,
+   "mass_mjup_at_P": 28.29987843294481,
+   "n": 200,
+   "frac_detected": 0.32,
+   "frac_above_observed": 0.98
+  },
+  {
+   "family": "etv",
+   "scale": 2.0,
+   "a0_mas": 0.22773721467103125,
+   "K_s": 143.9349102387433,
+   "mass_mjup_at_P": 58.28267919491557,
+   "n": 200,
+   "frac_detected": 0.87,
+   "frac_above_observed": 1.0
+  },
+  {
+   "family": "anyphase",
+   "scale": 0.05,
+   "a0_mas": 0.005693430366775782,
+   "K_s": 3.5983727559685827,
+   "mass_mjup_at_P": 1.3766741343905378,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.54
+  },
+  {
+   "family": "anyphase",
+   "scale": 0.1,
+   "a0_mas": 0.011386860733551564,
+   "K_s": 7.1967455119371655,
+   "mass_mjup_at_P": 2.7573041717603752,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.585
+  },
+  {
+   "family": "anyphase",
+   "scale": 0.25,
+   "a0_mas": 0.028467151833878906,
+   "K_s": 17.991863779842912,
+   "mass_mjup_at_P": 6.923057757692642,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.635
+  },
+  {
+   "family": "anyphase",
+   "scale": 0.5,
+   "a0_mas": 0.05693430366775781,
+   "K_s": 35.983727559685825,
+   "mass_mjup_at_P": 13.946299787279594,
+   "n": 200,
+   "frac_detected": 0.0,
+   "frac_above_observed": 0.855
+  },
+  {
+   "family": "anyphase",
+   "scale": 1.0,
+   "a0_mas": 0.11386860733551563,
+   "K_s": 71.96745511937165,
+   "mass_mjup_at_P": 28.29987843294481,
+   "n": 200,
+   "frac_detected": 0.335,
+   "frac_above_observed": 0.975
+  },
+  {
+   "family": "anyphase",
+   "scale": 2.0,
+   "a0_mas": 0.22773721467103125,
+   "K_s": 143.9349102387433,
+   "mass_mjup_at_P": 58.28267919491557,
+   "n": 200,
+   "frac_detected": 0.86,
+   "frac_above_observed": 1.0
+  }
+ ],
+ "limits": {
+  "a0_50_detect_etv": {
+   "a0_mas": 0.1511346970089571,
+   "flag": "interp",
+   "K_s": 95.52044043116601,
+   "mass_mjup_at_P": 37.921861211100165
+  },
+  "a0_90_detect_etv": {
+   "a0_mas": null,
+   "flag": "above_grid",
+   "K_s": null,
+   "mass_mjup_at_P": null
+  },
+  "a0_95_exclusion_etv": {
+   "a0_mas": 0.09489050611292967,
+   "flag": "interp",
+   "K_s": 59.97287926614303,
+   "mass_mjup_at_P": 23.469283894700386
+  },
+  "a0_50_detect_anyphase": {
+   "a0_mas": 0.14965588392667767,
+   "flag": "interp",
+   "K_s": 94.58579815688844,
+   "mass_mjup_at_P": 37.53655543264959
+  },
+  "a0_90_detect_anyphase": {
+   "a0_mas": null,
+   "flag": "above_grid",
+   "K_s": null,
+   "mass_mjup_at_P": null
+  },
+  "a0_95_exclusion_anyphase": {
+   "a0_mas": 0.1020072940713994,
+   "flag": "interp",
+   "K_s": 64.47084521110376,
+   "mass_mjup_at_P": 25.275312197880545
+  }
+ },
+ "best_fit": {
+  "P": 2009.0000266711006,
+  "e": 0.5,
+  "Tp": 670.0427153089311,
+  "chi2": 138.26496126790832,
+  "ti": {
+   "A": -0.014435834623404935,
+   "B": -0.009913775978573017,
+   "F": 0.03750921695555327,
+   "G": -0.0027419792269538514
+  },
+  "a0_mas": 0.04020457548212753,
+  "a0_err_mas": 0.031200384174872413,
+  "inc_deg": 75.2536604522767,
+  "omega_deg": 248.5615087215854,
+  "Omega_deg": 1.5268165676002994,
+  "dchi2": 2.735038732091482,
+  "mass_mjup": 12.47310172741118
+ },
+ "ephemeris_fit": null,
+ "periodogram": [
+  {
+   "P": 2009.0,
+   "S": 2.6360137277881086
+  },
+  {
+   "P": 2224.25,
+   "S": 2.627361952918671
+  },
+  {
+   "P": 2439.5,
+   "S": 2.6395472825446578
+  },
+  {
+   "P": 2654.75,
+   "S": 2.60833360448365
+  },
+  {
+   "P": 2870.0,
+   "S": 2.6130339567098817
+  },
+  {
+   "P": 3085.25,
+   "S": 2.616461209011068
+  },
+  {
+   "P": 3300.5,
+   "S": 2.6082740260303314
+  },
+  {
+   "P": 3515.75,
+   "S": 2.5926763830904487
+  },
+  {
+   "P": 3731.0,
+   "S": 2.5732047468727055
+  }
+ ],
+ "verdict": "INCONCLUSIVE"
+}
