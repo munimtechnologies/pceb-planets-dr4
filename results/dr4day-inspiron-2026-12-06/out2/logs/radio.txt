@@ -1,0 +1,33 @@
+[    0.6s] TAP gaiadr4.gaia_source failed: HTTP Error 503: 503
+[    1.2s] TAP gaiadr4.gaia_source_lite failed: HTTP Error 503: 503
+[    1.2s] gj896a source_id 2824770686019003904
+[   13.6s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[   26.1s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[   38.5s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[   50.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=2824770686019003904&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[   63.3s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[   75.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[   88.1s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[  100.6s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=2824770686019003904&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[  113.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  125.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  137.8s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  150.2s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=2824770686019003904&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  150.2s] VERDICT gj896a INCONCLUSIVE
+[  171.2s] tvlm513 gaiadr4.gaia_source: 1 rows
+[  171.2s] tvlm513 source_id 1262763648230973440
+[  183.6s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[  196.6s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[  209.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[  221.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD: [Errno 104] Connection reset by peer
+[  233.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[  246.3s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[  258.8s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[  271.2s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer
+[  283.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  296.1s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  308.5s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  320.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer
+[  320.9s] VERDICT tvlm513 INCONCLUSIVE
+
+----- stderr -----

@@ -1,0 +1,29 @@
+{
+ "project": "gj3512-giants-dr4 amendment 2",
+ "version": "0.1.0",
+ "ce_outcome": "NOT_RUN",
+ "validated_flag": true,
+ "systems": {
+  "gj317": {
+   "status": "no_points",
+   "verdicts": null,
+   "checks": {}
+  },
+  "gj463": {
+   "status": "no_points",
+   "verdicts": null,
+   "checks": {}
+  },
+  "gj9773": {
+   "status": "no_points",
+   "verdicts": null,
+   "checks": {}
+  },
+  "gj3512": {
+   "status": "no_points",
+   "verdicts": null,
+   "checks": {}
+  }
+ },
+ "runtime_s": 0.030815839767456055
+}

@@ -1,0 +1,42 @@
+{
+ "project": "gj3512-giants-dr4 amendment 1",
+ "version": "0.2.0",
+ "validated_flag": true,
+ "systems": {
+  "gj317": {
+   "status": "no_epochs",
+   "verdicts": {
+    "b": "INCONCLUSIVE",
+    "c": "INCONCLUSIVE"
+   },
+   "prediction_checks": null,
+   "mutual_inclination": null
+  },
+  "gj463": {
+   "status": "no_epochs",
+   "verdicts": {
+    "b": "INCONCLUSIVE"
+   },
+   "prediction_checks": null,
+   "mutual_inclination": null
+  },
+  "gj9773": {
+   "status": "no_epochs",
+   "verdicts": {
+    "b": "INCONCLUSIVE"
+   },
+   "prediction_checks": null,
+   "mutual_inclination": null
+  },
+  "gj3512": {
+   "status": "no_epochs",
+   "verdicts": {
+    "b": "INCONCLUSIVE",
+    "c": "INCONCLUSIVE"
+   },
+   "prediction_checks": null,
+   "mutual_inclination": null
+  }
+ },
+ "runtime_s": 637.8520903587341
+}

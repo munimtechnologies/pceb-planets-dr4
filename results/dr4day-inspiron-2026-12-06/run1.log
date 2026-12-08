@@ -1,0 +1,4 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/dr4day/venv, got /home/sheehan/mv2-near-misses/dr4day/work/../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/dr4day/venv, got /home/sheehan/mv2-near-misses/dr4day/work/../venv
+[    0.9s] PREFLIGHT False TAP error: HTTP Error 503: 503
+[    0.9s] OUTCOME DR4_NOT_AVAILABLE

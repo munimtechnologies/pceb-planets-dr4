@@ -1,0 +1,18 @@
+{
+ "project": "radio-planets-dr4",
+ "version": "0.1.0",
+ "target": "tvlm513",
+ "source_id": 1262763648230973440,
+ "source": {
+  "source_id": "1262763648230973440",
+  "ra": "225.28388285402184",
+  "dec": "22.833610398626497",
+  "parallax": "93.52502722499885",
+  "phot_g_mean_mag": "16.501766",
+  "sep_arcsec": 0.0005229946527997596,
+  "table": "gaiadr4.gaia_source"
+ },
+ "validated_flag": true,
+ "status": "no_epochs",
+ "verdict": "INCONCLUSIVE"
+}

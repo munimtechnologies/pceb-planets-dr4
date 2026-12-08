@@ -1,0 +1,14 @@
+{
+ "project": "pceb-planets-dr4",
+ "version": "0.1.0",
+ "target": "v893sco",
+ "star": "v893sco",
+ "validated_flag": true,
+ "source_id": 6039131391540808832,
+ "source": {
+  "note": "DR4 lookup failed; using the DR3 source_id"
+ },
+ "counts": null,
+ "status": "no_epochs",
+ "verdict": "INCONCLUSIVE"
+}

@@ -1,0 +1,21 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/dr4day/venv, got /home/sheehan/mv2-near-misses/dr4day/work/../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/dr4day/venv, got /home/sheehan/mv2-near-misses/dr4day/work/../venv
+[   11.8s] PREFLIGHT True source_id
+2206763890426244864
+
+[   11.8s] STEP validate: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python validate_job.py --data-dir /home/sheehan/mv2-near-misses/dr4day/data/validate --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/validate --skip-rehearsal
+[  269.5s] STEP validate exit 0
+[  269.5s] VALIDATED True
+[  269.5s] STEP proxima: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python proxima_job.py --data-dir /home/sheehan/mv2-near-misses/dr4day/data/proxima --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/proxima --validated
+[  436.7s] STEP proxima exit 1
+[  436.7s] STEP radio: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python radio_job.py --data-dir /home/sheehan/mv2-near-misses/dr4day/data/radio --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/radio --validated
+[  758.2s] STEP radio exit 0
+[  758.2s] STEP pceb: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python etv_job.py --data-dir /home/sheehan/mv2-near-misses/dr4day/data/pceb --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/pceb --validated
+[ 1556.2s] STEP pceb exit 0
+[ 1556.2s] STEP gj3512: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job.py --data-dir /home/sheehan/mv2-near-misses/dr4day/data/gj3512 --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/gj3512 --validated
+[ 1718.8s] STEP gj3512 exit 0
+[ 1718.8s] STEP gj3512a1: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job_a1.py --data-dir /home/sheehan/mv2-near-misses/dr4day/data/gj3512a1 --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/gj3512a1 --validated
+[ 2357.6s] STEP gj3512a1 exit 0
+[ 2357.6s] STEP gj3512ce: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python ce_dr4.py --points-dir /home/sheehan/mv2-near-misses/dr4day/out2/gj3512a1 --out-dir /home/sheehan/mv2-near-misses/dr4day/out2/gj3512ce --ce-outcome NOT_RUN --validated
+[ 2358.6s] STEP gj3512ce exit 0
+[ 2358.7s] OUTCOME RAN

@@ -1,0 +1,12 @@
+{
+ "project": "radio-planets-dr4",
+ "version": "0.1.0",
+ "target": "gj896a",
+ "source_id": 2824770686019003904,
+ "source": {
+  "note": "DR4 lookup failed; using the DR3 source_id"
+ },
+ "validated_flag": true,
+ "status": "no_epochs",
+ "verdict": "INCONCLUSIVE"
+}

@@ -1,0 +1,203 @@
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.prefix, expected /home/sheehan/mv2-near-misses/dr4day/venv, got /home/sheehan/mv2-near-misses/dr4day/work/../venv
+<frozen site>:107: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/sheehan/mv2-near-misses/dr4day/venv, got /home/sheehan/mv2-near-misses/dr4day/work/../venv
+test_failed_validation_never_passes_flag (test_dr4day.TestMain.test_failed_validation_never_passes_flag) ... [    0.4s] PREFLIGHT True source_id
+4295806720
+
+[    0.4s] STEP validate: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python validate_job.py --data-dir /tmp/tmpz3c89mi9/data/validate --out-dir /tmp/tmpz3c89mi9/out/validate --skip-rehearsal
+[    0.4s] STEP validate exit 0
+[    0.4s] VALIDATED False
+[    0.4s] STEP proxima: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python proxima_job.py --data-dir /tmp/tmpz3c89mi9/data/proxima --out-dir /tmp/tmpz3c89mi9/out/proxima
+[    0.4s] STEP proxima exit 0
+[    0.4s] STEP radio: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python radio_job.py --data-dir /tmp/tmpz3c89mi9/data/radio --out-dir /tmp/tmpz3c89mi9/out/radio
+[    0.4s] STEP radio exit 0
+[    0.4s] STEP pceb: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python etv_job.py --data-dir /tmp/tmpz3c89mi9/data/pceb --out-dir /tmp/tmpz3c89mi9/out/pceb
+[    0.4s] STEP pceb exit 0
+[    0.4s] STEP gj3512: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job.py --data-dir /tmp/tmpz3c89mi9/data/gj3512 --out-dir /tmp/tmpz3c89mi9/out/gj3512
+[    0.4s] STEP gj3512 exit 0
+[    0.4s] STEP gj3512a1: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job_a1.py --data-dir /tmp/tmpz3c89mi9/data/gj3512a1 --out-dir /tmp/tmpz3c89mi9/out/gj3512a1
+[    0.4s] STEP gj3512a1 exit 0
+[    0.4s] STEP gj3512ce: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python ce_dr4.py --points-dir /tmp/tmpz3c89mi9/out/gj3512a1 --out-dir /tmp/tmpz3c89mi9/out/gj3512ce --ce-outcome NOT_RUN
+[    0.4s] STEP gj3512ce exit 0
+[    0.4s] OUTCOME RAN
+ok
+test_missing_validation_file_is_not_validated (test_dr4day.TestMain.test_missing_validation_file_is_not_validated) ... ok
+test_not_available_stops (test_dr4day.TestMain.test_not_available_stops) ... [    0.5s] PREFLIGHT False Service Unavailable
+[    0.5s] OUTCOME DR4_NOT_AVAILABLE
+ok
+test_only_and_skip_preflight (test_dr4day.TestMain.test_only_and_skip_preflight) ... [    0.5s] STEP validate: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python validate_job.py --data-dir /tmp/tmp4ctrm43f/data/validate --out-dir /tmp/tmp4ctrm43f/out/validate --skip-rehearsal
+[    0.5s] STEP validate exit 0
+[    0.5s] VALIDATED True
+[    0.5s] STEP pceb: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python etv_job.py --data-dir /tmp/tmp4ctrm43f/data/pceb --out-dir /tmp/tmp4ctrm43f/out/pceb --validated
+[    0.5s] STEP pceb exit 0
+[    0.5s] OUTCOME RAN
+ok
+test_timeout_recorded_and_next_steps_run (test_dr4day.TestMain.test_timeout_recorded_and_next_steps_run) ... [    0.5s] PREFLIGHT True source_id
+4295806720
+
+[    0.5s] STEP validate: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python validate_job.py --data-dir /tmp/tmpsjns18b8/data/validate --out-dir /tmp/tmpsjns18b8/out/validate --skip-rehearsal
+[    0.5s] STEP validate exit 0
+[    0.5s] VALIDATED True
+[    0.5s] STEP proxima: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python proxima_job.py --data-dir /tmp/tmpsjns18b8/data/proxima --out-dir /tmp/tmpsjns18b8/out/proxima --validated
+[    0.5s] STEP proxima exit 0
+[    0.5s] STEP radio: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python radio_job.py --data-dir /tmp/tmpsjns18b8/data/radio --out-dir /tmp/tmpsjns18b8/out/radio --validated
+[    0.5s] STEP radio exit timeout
+[    0.5s] STEP pceb: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python etv_job.py --data-dir /tmp/tmpsjns18b8/data/pceb --out-dir /tmp/tmpsjns18b8/out/pceb --validated
+[    0.5s] STEP pceb exit 0
+[    0.5s] STEP gj3512: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job.py --data-dir /tmp/tmpsjns18b8/data/gj3512 --out-dir /tmp/tmpsjns18b8/out/gj3512 --validated
+[    0.5s] STEP gj3512 exit 0
+[    0.5s] STEP gj3512a1: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job_a1.py --data-dir /tmp/tmpsjns18b8/data/gj3512a1 --out-dir /tmp/tmpsjns18b8/out/gj3512a1 --validated
+[    0.5s] STEP gj3512a1 exit 0
+[    0.5s] STEP gj3512ce: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python ce_dr4.py --points-dir /tmp/tmpsjns18b8/out/gj3512a1 --out-dir /tmp/tmpsjns18b8/out/gj3512ce --ce-outcome CE_PASS --validated
+[    0.5s] STEP gj3512ce exit 0
+[    0.5s] OUTCOME RAN
+ok
+test_validated_order_and_flags (test_dr4day.TestMain.test_validated_order_and_flags) ... [    0.5s] PREFLIGHT True source_id
+4295806720
+
+[    0.5s] STEP validate: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python validate_job.py --data-dir /tmp/tmp_cf7ggd9/data/validate --out-dir /tmp/tmp_cf7ggd9/out/validate --skip-rehearsal
+[    0.5s] STEP validate exit 0
+[    0.5s] VALIDATED True
+[    0.5s] STEP proxima: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python proxima_job.py --data-dir /tmp/tmp_cf7ggd9/data/proxima --out-dir /tmp/tmp_cf7ggd9/out/proxima --validated
+[    0.5s] STEP proxima exit 0
+[    0.5s] STEP radio: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python radio_job.py --data-dir /tmp/tmp_cf7ggd9/data/radio --out-dir /tmp/tmp_cf7ggd9/out/radio --validated
+[    0.5s] STEP radio exit 0
+[    0.5s] STEP pceb: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python etv_job.py --data-dir /tmp/tmp_cf7ggd9/data/pceb --out-dir /tmp/tmp_cf7ggd9/out/pceb --validated
+[    0.5s] STEP pceb exit 0
+[    0.5s] STEP gj3512: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job.py --data-dir /tmp/tmp_cf7ggd9/data/gj3512 --out-dir /tmp/tmp_cf7ggd9/out/gj3512 --validated
+[    0.5s] STEP gj3512 exit 0
+[    0.5s] STEP gj3512a1: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python rv_job_a1.py --data-dir /tmp/tmp_cf7ggd9/data/gj3512a1 --out-dir /tmp/tmp_cf7ggd9/out/gj3512a1 --validated
+[    0.5s] STEP gj3512a1 exit 0
+[    0.5s] STEP gj3512ce: /home/sheehan/mv2-near-misses/dr4day/work/../venv/bin/python ce_dr4.py --points-dir /tmp/tmp_cf7ggd9/out/gj3512a1 --out-dir /tmp/tmp_cf7ggd9/out/gj3512ce --ce-outcome CE_PASS --validated
+[    0.5s] STEP gj3512ce exit 0
+[    0.5s] OUTCOME RAN
+ok
+test_error_page (test_dr4day.TestPreflight.test_error_page) ... ok
+test_exception (test_dr4day.TestPreflight.test_exception) ... ok
+test_live (test_dr4day.TestPreflight.test_live) ... ok
+test_bad_zip_rejected (test_io_gaia.TestSaveEpochs.test_bad_zip_rejected) ... ok
+test_error_text_rejected (test_io_gaia.TestSaveEpochs.test_error_text_rejected) ... ok
+test_good_csv_kept_and_readable (test_io_gaia.TestSaveEpochs.test_good_csv_kept_and_readable) ... ok
+test_header_only_rejected (test_io_gaia.TestSaveEpochs.test_header_only_rejected) ... ok
+test_html_rejected (test_io_gaia.TestSaveEpochs.test_html_rejected) ... ok
+test_votable_error_rejected (test_io_gaia.TestSaveEpochs.test_votable_error_rejected) ... ok
+test_zip_keeps_only_epoch_tables (test_io_gaia.TestSaveEpochs.test_zip_keeps_only_epoch_tables) ... ok
+test_zip_without_epochs_rejected (test_io_gaia.TestSaveEpochs.test_zip_without_epochs_rejected) ... ok
+test_new_structure_first_then_old_then_none (test_io_gaia.TestUrls.test_new_structure_first_then_old_then_none) ... ok
+test_csv_round_trip (test_gaiaorb.TestEpochs.test_csv_round_trip) ... ok
+test_exploded_rows (test_gaiaorb.TestEpochs.test_exploded_rows) ... ok
+test_inflation (test_gaiaorb.TestEpochs.test_inflation) ... ok
+test_normal_points (test_gaiaorb.TestEpochs.test_normal_points) ... ok
+test_parse_cell (test_gaiaorb.TestEpochs.test_parse_cell) ... ok
+test_time_zero_at_j2017_5 (test_gaiaorb.TestEpochs.test_time_zero_at_j2017_5) ... ok
+test_dr3_reference_a0 (test_gaiaorb.TestKepler.test_dr3_reference_a0) ... ok
+test_esa_bh3_masses (test_gaiaorb.TestKepler.test_esa_bh3_masses) ... ok
+test_esa_bh3_thiele_innes (test_gaiaorb.TestKepler.test_esa_bh3_thiele_innes) ... ok
+test_kepler_equation (test_gaiaorb.TestKepler.test_kepler_equation) ... ok
+test_major_axis_time_circular (test_gaiaorb.TestKepler.test_major_axis_time_circular) ... ok
+test_phase_offset (test_gaiaorb.TestKepler.test_phase_offset) ... ok
+test_proxima_reflex (test_gaiaorb.TestKepler.test_proxima_reflex) ... ok
+test_ti_round_trip (test_gaiaorb.TestKepler.test_ti_round_trip) ... ok
+test_extend_basis_orthonormal (test_gaiaorb.TestLinalg.test_extend_basis_orthonormal) ... ok
+test_wls_exact (test_gaiaorb.TestLinalg.test_wls_exact) ... ok
+test_fit_orbit_recovers (test_gaiaorb.TestModel.test_fit_orbit_recovers) ... ok
+test_gridstat_equals_chi2_difference (test_gaiaorb.TestModel.test_gridstat_equals_chi2_difference) ... ok
+test_jitter (test_gaiaorb.TestModel.test_jitter) ... ok
+test_perspective_acceleration_exact (test_gaiaorb.TestModel.test_perspective_acceleration_exact) ... ok
+test_draw_orbit (test_gaiaorb.TestPrereg.test_draw_orbit) ... ok
+test_helpers (test_gaiaorb.TestPrereg.test_helpers) ... ok
+test_run_test_detects_rv_like_planet (test_gaiaorb.TestPrereg.test_run_test_detects_rv_like_planet) ... ok
+test_run_test_flags_planet_too_massive_for_rv (test_gaiaorb.TestPrereg.test_run_test_flags_planet_too_massive_for_rv) ... ok
+test_run_test_no_planet (test_gaiaorb.TestPrereg.test_run_test_no_planet) ... ok
+test_too_few_transits (test_gaiaorb.TestPrereg.test_too_few_transits) ... ok
+test_base_cols_exact_9p (test_radio.TestBase.test_base_cols_exact_9p) ... ok
+test_clean_jitter_and_params (test_radio.TestBase.test_clean_jitter_and_params) ... ok
+test_gridstatn_equals_chi2_difference (test_radio.TestBase.test_gridstatn_equals_chi2_difference) ... ok
+test_draw_orbit (test_radio.TestOrbits.test_draw_orbit) ... ok
+test_fit_at_exact (test_radio.TestOrbits.test_fit_at_exact) ... ok
+test_published_masses (test_radio.TestOrbits.test_published_masses) ... ok
+test_template_sign (test_radio.TestOrbits.test_template_sign) ... ok
+test_tp_days (test_radio.TestOrbits.test_tp_days) ... ok
+test_detects_published_gj896_orbit (test_radio.TestRun.test_detects_published_gj896_orbit) ... ok
+test_helpers (test_radio.TestRun.test_helpers) ... ok
+test_no_planet_is_excluded (test_radio.TestRun.test_no_planet_is_excluded) ... ok
+test_too_few_transits (test_radio.TestRun.test_too_few_transits) ... ok
+test_tvlm_path_runs (test_radio.TestRun.test_tvlm_path_runs) ... ok
+test_verdict_rules (test_radio.TestRun.test_verdict_rules) ... ok
+test_none_when_far_or_wrong (test_radio.TestSelect.test_none_when_far_or_wrong) ... ok
+test_picks_eq_peg_a_not_b (test_radio.TestSelect.test_picks_eq_peg_a_not_b) ... ok
+test_propagate (test_radio.TestSelect.test_propagate) ... ok
+test_draw_orbit (test_etv.TestDraws.test_draw_orbit) ... ok
+test_exact_circular (test_etv.TestEphemerisFit.test_exact_circular) ... ok
+test_exact_eccentric (test_etv.TestEphemerisFit.test_exact_eccentric) ... ok
+test_none_without_phase (test_etv.TestEphemerisFit.test_none_without_phase) ... ok
+test_a0_pred (test_etv.TestPredictions.test_a0_pred) ... ok
+test_band (test_etv.TestPredictions.test_band) ... ok
+test_central_tp (test_etv.TestPredictions.test_central_tp) ... ok
+test_cfg_and_grid (test_etv.TestPredictions.test_cfg_and_grid) ... ok
+test_eph_basis_identity (test_etv.TestPredictions.test_eph_basis_identity) ... ok
+test_k_roundtrip (test_etv.TestPredictions.test_k_roundtrip) ... ok
+test_light_second (test_etv.TestPredictions.test_light_second) ... ok
+test_los_shape_matches_paper_forms (test_etv.TestPredictions.test_los_shape_matches_paper_forms) ... ok
+test_masses_match_papers (test_etv.TestPredictions.test_masses_match_papers) ... ok
+test_tables_consistent (test_etv.TestPredictions.test_tables_consistent) ... ok
+test_absent_rr_cae_companion_is_excluded (test_etv.TestRun.test_absent_rr_cae_companion_is_excluded) ... ok
+test_detects_claimed_de_cvn_orbit (test_etv.TestRun.test_detects_claimed_de_cvn_orbit) ... ok
+test_too_few_transits (test_etv.TestRun.test_too_few_transits) ... ok
+test_verdict_rules (test_etv.TestRun.test_verdict_rules) ... ok
+test_select_qs_vir (test_etv.TestSelect.test_select_qs_vir) ... ok
+test_no_planets_not_detected (test_rvdr4.TestNull.test_no_planets_not_detected) ... ok
+test_cholesky (test_rvdr4.TestPredictions.test_cholesky) ... ok
+test_min_wobble_gives_msini (test_rvdr4.TestPredictions.test_min_wobble_gives_msini) ... ok
+test_minimum_wobbles (test_rvdr4.TestPredictions.test_minimum_wobbles) ... ok
+test_tp_circular (test_rvdr4.TestPredictions.test_tp_circular) ... ok
+test_tp_round_trip_b (test_rvdr4.TestPredictions.test_tp_round_trip_b) ... ok
+test_b_recovered (test_rvdr4.TestRecovery.test_b_recovered) ... ok
+test_c_recovered (test_rvdr4.TestRecovery.test_c_recovered) ... ok
+test_status (test_rvdr4.TestRecovery.test_status) ... ok
+test_branches (test_rvdr4.TestVerdict.test_branches) ... ok
+test_b (test_rvdr4_a1.TestGJ317.test_b) ... ok
+test_c (test_rvdr4_a1.TestGJ317.test_c) ... ok
+test_coplanar (test_rvdr4_a1.TestGJ317.test_coplanar) ... ok
+test_discriminates_published_predictions (test_rvdr4_a1.TestGJ463.test_discriminates_published_predictions) ... ok
+test_recovered (test_rvdr4_a1.TestGJ463.test_recovered) ... ok
+test_both_fits_and_combined_verdict (test_rvdr4_a1.TestGJ9773OmegaAmbiguity.test_both_fits_and_combined_verdict) ... ok
+test_unvalidated_is_inconclusive (test_rvdr4_a1.TestGJ9773OmegaAmbiguity.test_unvalidated_is_inconclusive) ... ok
+test_fold_and_circ (test_rvdr4_a1.TestGeometry.test_fold_and_circ) ... ok
+test_mutual_inclination (test_rvdr4_a1.TestGeometry.test_mutual_inclination) ... ok
+test_gj3512_unchanged (test_rvdr4_a1.TestInputs.test_gj3512_unchanged) ... ok
+test_min_wobble_gives_msini (test_rvdr4_a1.TestInputs.test_min_wobble_gives_msini) ... ok
+test_minimum_wobbles (test_rvdr4_a1.TestInputs.test_minimum_wobbles) ... ok
+test_stars_and_predictions (test_rvdr4_a1.TestInputs.test_stars_and_predictions) ... ok
+test_tp_round_trip (test_rvdr4_a1.TestInputs.test_tp_round_trip) ... ok
+test_combine_omega (test_rvdr4_a1.TestRules.test_combine_omega) ... ok
+test_prediction_checks (test_rvdr4_a1.TestRules.test_prediction_checks) ... ok
+test_logsumexp (test_rvincl.TestHelpers.test_logsumexp) ... ok
+test_omega_nodes (test_rvincl.TestHelpers.test_omega_nodes) ... ok
+test_quantile_uniform (test_rvincl.TestHelpers.test_quantile_uniform) ... ok
+test_s_rel_sigma (test_rvincl.TestHelpers.test_s_rel_sigma) ... ok
+test_a_integral_closed_form (test_rvincl.TestIntegral.test_a_integral_closed_form) ... ok
+test_flat (test_rvincl.TestIntegral.test_flat) ... ok
+test_two_peaks (test_rvincl.TestIntegral.test_two_peaks) ... ok
+test_von_mises_narrow_refined (test_rvincl.TestIntegral.test_von_mises_narrow_refined) ... ok
+test_von_mises_very_narrow_laplace (test_rvincl.TestIntegral.test_von_mises_very_narrow_laplace) ... ok
+test_von_mises_wide (test_rvincl.TestIntegral.test_von_mises_wide) ... ok
+test_bad_covariance (test_rvincl.TestPosterior.test_bad_covariance) ... ok
+test_face_on_recovered (test_rvincl.TestPosterior.test_face_on_recovered) ... ok
+test_flipped_convention_still_recovered (test_rvincl.TestPosterior.test_flipped_convention_still_recovered) ... ok
+test_inclined_and_branch_evidence (test_rvincl.TestPosterior.test_inclined_and_branch_evidence) ... ok
+test_intermediate_recovered_and_mass (test_rvincl.TestPosterior.test_intermediate_recovered_and_mass) ... ok
+test_omega_nodes_run (test_rvincl.TestPosterior.test_omega_nodes_run) ... ok
+test_chi2_matches_campbell (test_rvincl.TestQuadraticForms.test_chi2_matches_campbell) ... ok
+test_terms_match_a_integral (test_rvincl.TestQuadraticForms.test_terms_match_a_integral) ... ok
+test_checks (test_ce_dr4.TestGJ463.test_checks) ... ok
+test_constrained_primary_and_recovered (test_ce_dr4.TestGJ463.test_constrained_primary_and_recovered) ... ok
+test_combine_checks (test_ce_dr4.TestRules.test_combine_checks) ... ok
+test_gj9773_both_omegas (test_ce_dr4.TestRules.test_gj9773_both_omegas) ... ok
+test_inputs (test_ce_dr4.TestRules.test_inputs) ... ok
+test_read_points_round_trip (test_ce_dr4.TestRules.test_read_points_round_trip) ... ok
+test_shape_primary_when_calibration_fails (test_ce_dr4.TestRules.test_shape_primary_when_calibration_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 131 tests in 233.571s
+
+OK

@@ -1,0 +1,23 @@
+{
+ "system": "gj317",
+ "a0_min_mas": {
+  "b": 0.2997160935280095,
+  "c": 1.1269253053703365
+ },
+ "source_id": 5701750715316821248,
+ "source": {
+  "source_id": "5701750715316821248",
+  "ra": "130.24424606750847",
+  "dec": "-23.452361693898176",
+  "parallax": "65.80899020004874",
+  "phot_g_mean_mag": "10.789249",
+  "sep_arcsec": 0.0006839276943970745,
+  "table": "gaiadr4.gaia_source"
+ },
+ "counts": null,
+ "status": "no_epochs",
+ "verdicts": {
+  "b": "INCONCLUSIVE",
+  "c": "INCONCLUSIVE"
+ }
+}

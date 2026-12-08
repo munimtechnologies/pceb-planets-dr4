@@ -1,0 +1,169 @@
+{
+ "project": "near-misses Gaia DR4 day",
+ "version": "0.1.0",
+ "ce_outcome": "NOT_RUN",
+ "steps": [
+  {
+   "step": "validate",
+   "exit": 0,
+   "seconds": 257.8,
+   "tail": "an_yr': 4.921588098103269, 'median_sigma_mas': 0.0479576263664752, 'median_inflation': 1.2178129767866859}\n[   15.7s] source 4181040337841125632: {'source_id': 4181040337841125632, 'n_rows': 97, 'n_transits': 97, 'n_points': 72, 'ccd_total': 970, 'ccd_used': 637, 'too_few_ccd': 25, 'span_yr': 4.745299304714362, 'median_sigma_mas': 0.03736187714765005, 'median_inflation': 1.0}\n[   15.7s] source 4318465066420528000: {'source_id': 4318465066420528000, 'n_rows': 77, 'n_transits': 77, 'n_points': 63, 'ccd_total': 770, 'ccd_used': 558, 'too_few_ccd': 14, 'span_yr': 5.095158148657869, 'median_sigma_mas': 0.03546010251938463, 'median_inflation': 1.13333861977001}\n[   15.7s] source 435469040545191680: {'source_id': 435469040545191680, 'n_rows': 81, 'n_transits': 81, 'n_points': 74, 'ccd_total': 810, 'ccd_used': 649, 'too_few_ccd': 7, 'span_yr': 4.761013120050871, 'median_sigma_mas': 0.050203643520905714, 'median_inflation': 1.0}\n[   15.8s] source 60730287810150016: {'source_id': 60730287810150016, 'n_rows': 73, 'n_transits': 73, 'n_points': 70, 'ccd_total': 730, 'ccd_used': 608, 'too_few_ccd': 3, 'span_yr': 5.021369587688776, 'median_sigma_mas': 1.6306576230579457, 'median_inflation': 1.0}\n[   15.8s] gate block bh3_5p\n[   15.8s] gate block bh3_orbit\n[   20.5s] gate block hd114762_orbit\n[   52.5s] gate block gaia4_orbit\n[  100.7s] gate block qso1\n[  102.6s] gate block qso2\n[  104.2s] gate block qso3\n[  105.7s] gate block injection_recovery\n[  257.0s] VALIDATION VALIDATED (25/25 gates)\n",
+   "results": {
+    "validation.json": {
+     "verdict": "VALIDATED",
+     "n_passed": 25,
+     "n_gates": 25
+    }
+   }
+  },
+  {
+   "step": "proxima",
+   "exit": 1,
+   "seconds": 167.2,
+   "tail": "eset by peer\n[   92.2s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+5853498713190525696&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  104.6s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5853498713190525696&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  117.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5853498713190525696&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  129.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+5853498713190525696&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  141.8s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+5853498713190525696&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  154.3s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5853498713190525696&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  166.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5853498713190525696&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\nno epoch astrometry found for source 5853498713190525696\n",
+   "results": {}
+  },
+  {
+   "step": "radio",
+   "exit": 0,
+   "seconds": 321.5,
+   "tail": "104] Connection reset by peer\n[  246.3s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  258.8s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  271.2s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  283.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  296.1s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  308.5s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  320.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1262763648230973440&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  320.9s] VERDICT tvlm513 INCONCLUSIVE\n",
+   "results": {
+    "results_gj896a.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "results_tvlm513.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "summary_radio.json": {
+     "verdicts": {
+      "gj896a": "INCONCLUSIVE",
+      "tvlm513": "INCONCLUSIVE"
+     }
+    }
+   }
+  },
+  {
+   "step": "pceb",
+   "exit": 0,
+   "seconds": 798.0,
+   "tail": "104] Connection reset by peer\n[  722.2s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+6039131391540808832&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  734.7s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=6039131391540808832&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  747.1s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=6039131391540808832&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  759.5s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+6039131391540808832&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  772.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+6039131391540808832&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  784.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=6039131391540808832&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  796.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=6039131391540808832&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  796.9s] VERDICT v893sco INCONCLUSIVE\n",
+   "results": {
+    "results_decvn.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "results_hwvir_s2.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "results_hwvir_s4.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "results_qsvir.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "results_rrcae.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "results_v893sco.json": {
+     "verdict": "INCONCLUSIVE",
+     "status": "no_epochs"
+    },
+    "summary_etv.json": {
+     "verdicts": {
+      "qsvir": "INCONCLUSIVE",
+      "decvn": "INCONCLUSIVE",
+      "rrcae": "INCONCLUSIVE",
+      "hwvir_s2": "INCONCLUSIVE",
+      "hwvir_s4": "INCONCLUSIVE",
+      "v893sco": "INCONCLUSIVE"
+     }
+    }
+   }
+  },
+  {
+   "step": "gj3512",
+   "exit": 0,
+   "seconds": 162.6,
+   "tail": "ch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[   99.6s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  112.1s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  124.5s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  136.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  149.3s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  161.8s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  161.8s] VERDICT GJ 3512 b INCONCLUSIVE\n[  161.8s] VERDICT GJ 3512 c INCONCLUSIVE\n",
+   "results": {
+    "results_gj3512.json": {
+     "verdicts": {
+      "b": "INCONCLUSIVE",
+      "c": "INCONCLUSIVE"
+     },
+     "status": "no_epochs"
+    }
+   }
+  },
+  {
+   "step": "gj3512a1",
+   "exit": 0,
+   "seconds": 638.8,
+   "tail": "ch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  575.5s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  588.0s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4&DATA_STRUCTURE=INDIVIDUAL: [Errno 104] Connection reset by peer\n[  600.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  612.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  625.4s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  637.9s] fetch failed https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=1040827088726734976&FORMAT=votable&RELEASE=Gaia+DR4: [Errno 104] Connection reset by peer\n[  637.9s] VERDICT GJ 3512 b INCONCLUSIVE\n[  637.9s] VERDICT GJ 3512 c INCONCLUSIVE\n",
+   "results": {
+    "results_a1_gj317.json": {
+     "verdicts": {
+      "b": "INCONCLUSIVE",
+      "c": "INCONCLUSIVE"
+     },
+     "status": "no_epochs"
+    },
+    "results_a1_gj3512.json": {
+     "verdicts": {
+      "b": "INCONCLUSIVE",
+      "c": "INCONCLUSIVE"
+     },
+     "status": "no_epochs"
+    },
+    "results_a1_gj463.json": {
+     "verdicts": {
+      "b": "INCONCLUSIVE"
+     },
+     "status": "no_epochs"
+    },
+    "results_a1_gj9773.json": {
+     "verdicts": {
+      "b": "INCONCLUSIVE"
+     },
+     "status": "no_epochs"
+    },
+    "results_a1_summary.json": {}
+   }
+  },
+  {
+   "step": "gj3512ce",
+   "exit": 0,
+   "seconds": 1.1,
+   "tail": "[    0.0s] SYSTEM gj317 no_points\n[    0.0s] SYSTEM gj463 no_points\n[    0.0s] SYSTEM gj9773 no_points\n[    0.0s] SYSTEM gj3512 no_points\n",
+   "results": {
+    "results_ce_dr4_gj317.json": {
+     "status": "no_points"
+    },
+    "results_ce_dr4_gj3512.json": {
+     "status": "no_points"
+    },
+    "results_ce_dr4_gj463.json": {
+     "status": "no_points"
+    },
+    "results_ce_dr4_gj9773.json": {
+     "status": "no_points"
+    },
+    "results_ce_dr4_summary.json": {}
+   }
+  }
+ ],
+ "preflight": {
+  "ok": true,
+  "detail": "source_id\n2206763890426244864\n"
+ },
+ "validated": true,
+ "runtime_s": 2358.7,
+ "outcome": "RAN"
+}

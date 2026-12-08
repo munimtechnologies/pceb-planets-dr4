@@ -1,0 +1,12 @@
+{
+ "project": "near-misses Gaia DR4 day",
+ "version": "0.1.0",
+ "ce_outcome": "NOT_RUN",
+ "steps": [],
+ "preflight": {
+  "ok": false,
+  "detail": "TAP error: HTTP Error 503: 503"
+ },
+ "outcome": "DR4_NOT_AVAILABLE",
+ "runtime_s": 0.9
+}

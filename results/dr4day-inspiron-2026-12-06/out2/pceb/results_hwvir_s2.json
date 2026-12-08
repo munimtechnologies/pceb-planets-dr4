@@ -1,0 +1,20 @@
+{
+ "project": "pceb-planets-dr4",
+ "version": "0.1.0",
+ "target": "hwvir_s2",
+ "star": "hwvir",
+ "validated_flag": true,
+ "source_id": 3675067076961979264,
+ "source": {
+  "source_id": "3675067076961979264",
+  "ra": "191.08437202493377",
+  "dec": "-8.671423138903483",
+  "parallax": "5.692196113032771",
+  "phot_g_mean_mag": "10.613744",
+  "sep_arcsec": 0.0004966486210502939,
+  "table": "gaiadr4.gaia_source"
+ },
+ "counts": null,
+ "status": "no_epochs",
+ "verdict": "INCONCLUSIVE"
+}

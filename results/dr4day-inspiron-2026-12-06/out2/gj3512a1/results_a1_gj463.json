@@ -1,0 +1,15 @@
+{
+ "system": "gj463",
+ "a0_min_mas": {
+  "b": 0.6211615953381318
+ },
+ "source_id": 1584088431025057792,
+ "source": {
+  "note": "DR4 lookup failed; using the DR3 source_id"
+ },
+ "counts": null,
+ "status": "no_epochs",
+ "verdicts": {
+  "b": "INCONCLUSIVE"
+ }
+}

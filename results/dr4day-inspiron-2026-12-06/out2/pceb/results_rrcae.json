@@ -1,0 +1,20 @@
+{
+ "project": "pceb-planets-dr4",
+ "version": "0.1.0",
+ "target": "rrcae",
+ "star": "rrcae",
+ "validated_flag": true,
+ "source_id": 4788741548375134336,
+ "source": {
+  "source_id": "4788741548375134336",
+  "ra": "65.2734009267906",
+  "dec": "-48.65455667330318",
+  "parallax": "47.152625874439636",
+  "phot_g_mean_mag": "13.665895",
+  "sep_arcsec": 0.00012125751211258329,
+  "table": "gaiadr4.gaia_source"
+ },
+ "counts": null,
+ "status": "no_epochs",
+ "verdict": "INCONCLUSIVE"
+}

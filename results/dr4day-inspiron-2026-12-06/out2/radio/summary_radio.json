@@ -1,0 +1,10 @@
+{
+ "project": "radio-planets-dr4",
+ "version": "0.1.0",
+ "validated_flag": true,
+ "verdicts": {
+  "gj896a": "INCONCLUSIVE",
+  "tvlm513": "INCONCLUSIVE"
+ },
+ "runtime_s": 320.93538999557495
+}
