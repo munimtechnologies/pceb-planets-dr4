@@ -1,0 +1,34 @@
+[    2.3s] gaiadr4.gaia_source: [{'source_id': '5853498713190525696', 'ra': '217.38888872823364', 'dec': '-62.67575450923386', 'parallax': '768.0238494578335', 'phot_g_mean_mag': '9.022176'}]
+[    2.3s] source_id 5853498713190525696
+[   15.2s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+5853498713190525696&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/proxima/proxima-epochs.csv']
+[   15.2s] rows 194 -> points 164 ({'transits': 194, 'kept': 164, 'too_few_ccd': 30, 'ccd_total': 1940, 'ccd_used': 1456})
+[   15.3s] 5p: N=164 clipped=0 jitter=0.0638 mas plx=768.0311+-0.0170
+[   18.1s] S_obs=35.113 at P=1600 e=0.30
+[  323.6s] thresholds gauss=19.156 perm=20.064  p=0.0004998/0.0004998
+[  338.5s] inj iso m=1.0 det=0.970 exc=0.705
+[  354.7s] inj iso m=2.5 det=0.905 exc=0.760
+[  369.5s] inj iso m=4.0 det=0.965 exc=0.905
+[  383.1s] inj iso m=5.8 det=1.000 exc=0.985
+[  396.2s] inj iso m=8.0 det=1.000 exc=1.000
+[  409.1s] inj iso m=12.0 det=1.000 exc=1.000
+[  422.3s] inj iso m=18.0 det=1.000 exc=1.000
+[  435.7s] inj iso m=25.0 det=1.000 exc=1.000
+[  448.8s] inj edge m=1.0 det=1.000 exc=0.535
+[  461.6s] inj edge m=2.5 det=0.965 exc=0.690
+[  474.6s] inj edge m=4.0 det=0.955 exc=0.810
+[  488.2s] inj edge m=5.8 det=1.000 exc=0.975
+[  501.5s] inj edge m=8.0 det=1.000 exc=0.995
+[  515.2s] inj edge m=12.0 det=1.000 exc=1.000
+[  531.5s] inj edge m=18.0 det=1.000 exc=1.000
+[  549.5s] inj edge m=25.0 det=1.000 exc=1.000
+[  566.5s] inj k20 m=1.0 det=1.000 exc=1.000
+[  582.8s] inj k20 m=2.5 det=1.000 exc=1.000
+[  599.5s] inj k20 m=4.0 det=1.000 exc=1.000
+[  620.9s] inj k20 m=5.8 det=1.000 exc=1.000
+[  642.1s] inj k20 m=8.0 det=1.000 exc=1.000
+[  662.8s] inj k20 m=12.0 det=1.000 exc=1.000
+[  686.3s] inj k20 m=18.0 det=1.000 exc=1.000
+[  707.3s] inj k20 m=25.0 det=1.000 exc=1.000
+[  910.7s] VERDICT DETECTED
+
+----- stderr -----

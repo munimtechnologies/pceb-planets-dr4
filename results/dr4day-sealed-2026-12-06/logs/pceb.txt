@@ -1,0 +1,124 @@
+[    6.7s] qsvir gaiadr4.gaia_source: 1 rows
+[    6.7s] qsvir source_id 3612227169936143360
+[   63.2s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+3612227169936143360&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/pceb/qsvir-epochs.csv']
+[   63.2s] qsvir rows 65 -> points 54 ({'transits': 65, 'kept': 54, 'too_few_ccd': 11, 'ccd_total': 650, 'ccd_used': 468})
+[   63.2s] qsvir base 5p: N=54 clipped=0 jitter=0.1566 mas plx=19.9121+-0.0445
+[   63.4s] qsvir S_obs=3.265 at P=6705.6 e=0.91 (grid 333)
+[   80.3s] qsvir thresholds gauss=23.183 perm=17.042 p=0.8521/0.8131
+[   81.2s] qsvir inj etv x0.05 (a0 0.306 mas) det=0.000 exc=0.525
+[   82.0s] qsvir inj etv x0.10 (a0 0.613 mas) det=0.000 exc=0.550
+[   82.8s] qsvir inj etv x0.25 (a0 1.532 mas) det=0.000 exc=0.865
+[   83.5s] qsvir inj etv x0.50 (a0 3.064 mas) det=0.160 exc=0.990
+[   84.3s] qsvir inj etv x1.00 (a0 6.128 mas) det=0.810 exc=1.000
+[   85.1s] qsvir inj etv x2.00 (a0 12.256 mas) det=0.990 exc=1.000
+[   86.0s] qsvir inj anyphase x0.05 (a0 0.306 mas) det=0.000 exc=0.665
+[   86.8s] qsvir inj anyphase x0.10 (a0 0.613 mas) det=0.105 exc=0.685
+[   87.7s] qsvir inj anyphase x0.25 (a0 1.532 mas) det=0.340 exc=0.935
+[   88.6s] qsvir inj anyphase x0.50 (a0 3.064 mas) det=0.600 exc=0.995
+[   89.5s] qsvir inj anyphase x1.00 (a0 6.128 mas) det=0.930 exc=1.000
+[   90.5s] qsvir inj anyphase x2.00 (a0 12.256 mas) det=0.995 exc=1.000
+[   90.6s] qsvir best P=6705.6 e=0.97 a0=0.5605+-0.4023 mas; ephemeris fit a0=0.8202+-0.7802 (pred 6.1282)
+[   90.6s] VERDICT qsvir EXCLUDED
+[  106.2s] decvn gaiadr4.gaia_source: 1 rows
+[  106.2s] decvn source_id 1550299304833675392
+[  136.4s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1550299304833675392&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/pceb/decvn-epochs.csv']
+[  136.5s] decvn rows 143 -> points 117 ({'transits': 143, 'kept': 117, 'too_few_ccd': 26, 'ccd_total': 1430, 'ccd_used': 1029})
+[  136.5s] decvn base 5p: N=117 clipped=0 jitter=0.1024 mas plx=32.7688+-0.0204
+[  136.7s] decvn S_obs=2.268 at P=3688.3 e=0.40 (grid 225)
+[  164.3s] decvn thresholds gauss=20.460 perm=17.627 p=0.8306/0.8111
+[  165.5s] decvn inj etv x0.05 (a0 0.092 mas) det=0.000 exc=0.660
+[  166.8s] decvn inj etv x0.10 (a0 0.185 mas) det=0.035 exc=0.865
+[  168.0s] decvn inj etv x0.25 (a0 0.462 mas) det=0.750 exc=1.000
+[  169.3s] decvn inj etv x0.50 (a0 0.924 mas) det=0.995 exc=1.000
+[  170.7s] decvn inj etv x1.00 (a0 1.849 mas) det=1.000 exc=1.000
+[  171.9s] decvn inj etv x2.00 (a0 3.697 mas) det=1.000 exc=1.000
+[  173.2s] decvn inj anyphase x0.05 (a0 0.092 mas) det=0.000 exc=0.700
+[  174.4s] decvn inj anyphase x0.10 (a0 0.185 mas) det=0.090 exc=0.860
+[  175.8s] decvn inj anyphase x0.25 (a0 0.462 mas) det=0.710 exc=1.000
+[  177.2s] decvn inj anyphase x0.50 (a0 0.924 mas) det=0.975 exc=1.000
+[  178.6s] decvn inj anyphase x1.00 (a0 1.849 mas) det=1.000 exc=1.000
+[  179.9s] decvn inj anyphase x2.00 (a0 3.697 mas) det=1.000 exc=1.000
+[  180.0s] decvn best P=3688.3 e=0.50 a0=0.0862+-0.1022 mas; ephemeris fit a0=0.0935+-0.0709 (pred 1.8487)
+[  180.0s] VERDICT decvn EXCLUDED
+[  186.9s] rrcae gaiadr4.gaia_source: 1 rows
+[  186.9s] rrcae source_id 4788741548375134336
+[  232.8s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+4788741548375134336&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/pceb/rrcae-epochs.csv']
+[  232.9s] rrcae rows 74 -> points 68 ({'transits': 74, 'kept': 68, 'too_few_ccd': 6, 'ccd_total': 740, 'ccd_used': 590})
+[  232.9s] rrcae base 5p: N=68 clipped=0 jitter=0.1491 mas plx=47.1551+-0.0305
+[  233.0s] rrcae S_obs=14.640 at P=5456.8 e=0.40 (grid 225)
+[  248.3s] rrcae thresholds gauss=19.086 perm=16.914 p=0.01199/0.004998
+[  249.1s] rrcae inj etv x0.05 (a0 0.067 mas) det=0.000 exc=0.545
+[  249.9s] rrcae inj etv x0.10 (a0 0.133 mas) det=0.000 exc=0.495
+[  250.7s] rrcae inj etv x0.25 (a0 0.334 mas) det=0.390 exc=0.610
+[  251.5s] rrcae inj etv x0.50 (a0 0.667 mas) det=0.530 exc=0.720
+[  252.3s] rrcae inj etv x1.00 (a0 1.334 mas) det=1.000 exc=1.000
+[  253.1s] rrcae inj etv x2.00 (a0 2.669 mas) det=1.000 exc=1.000
+[  253.8s] rrcae inj anyphase x0.05 (a0 0.067 mas) det=0.000 exc=0.535
+[  254.5s] rrcae inj anyphase x0.10 (a0 0.133 mas) det=0.000 exc=0.495
+[  255.2s] rrcae inj anyphase x0.25 (a0 0.334 mas) det=0.195 exc=0.495
+[  255.9s] rrcae inj anyphase x0.50 (a0 0.667 mas) det=0.370 exc=0.610
+[  256.6s] rrcae inj anyphase x1.00 (a0 1.334 mas) det=0.760 exc=0.855
+[  257.3s] rrcae inj anyphase x2.00 (a0 2.669 mas) det=0.960 exc=0.975
+[  257.4s] rrcae best P=5456.8 e=0.50 a0=1.8747+-0.6238 mas; ephemeris fit a0=0.4569+-0.2131 (pred 1.3345)
+[  257.4s] VERDICT rrcae UPPER_LIMIT
+[  267.9s] hwvir gaiadr4.gaia_source: 1 rows
+[  267.9s] hwvir source_id 3675067076961979264
+[  301.1s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+3675067076961979264&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/pceb/hwvir-epochs.csv']
+[  301.1s] hwvir rows 69 -> points 60 ({'transits': 69, 'kept': 60, 'too_few_ccd': 9, 'ccd_total': 690, 'ccd_used': 528})
+[  301.1s] hwvir_s2 base 5p: N=60 clipped=0 jitter=0.0291 mas plx=5.6937+-0.0152
+[  301.2s] hwvir_s2 S_obs=3.697 at P=3339.0 e=0.40 (grid 225)
+[  314.8s] hwvir_s2 thresholds gauss=21.745 perm=14.558 p=0.6022/0.5617
+[  315.6s] hwvir_s2 inj etv x0.05 (a0 0.012 mas) det=0.000 exc=0.530
+[  316.5s] hwvir_s2 inj etv x0.10 (a0 0.025 mas) det=0.000 exc=0.525
+[  317.2s] hwvir_s2 inj etv x0.25 (a0 0.062 mas) det=0.000 exc=0.775
+[  317.9s] hwvir_s2 inj etv x0.50 (a0 0.124 mas) det=0.075 exc=0.970
+[  318.6s] hwvir_s2 inj etv x1.00 (a0 0.249 mas) det=0.655 exc=1.000
+[  319.2s] hwvir_s2 inj etv x2.00 (a0 0.497 mas) det=0.985 exc=1.000
+[  319.9s] hwvir_s2 inj anyphase x0.05 (a0 0.012 mas) det=0.000 exc=0.550
+[  320.6s] hwvir_s2 inj anyphase x0.10 (a0 0.025 mas) det=0.000 exc=0.570
+[  321.2s] hwvir_s2 inj anyphase x0.25 (a0 0.062 mas) det=0.000 exc=0.755
+[  321.8s] hwvir_s2 inj anyphase x0.50 (a0 0.124 mas) det=0.040 exc=0.975
+[  322.5s] hwvir_s2 inj anyphase x1.00 (a0 0.249 mas) det=0.525 exc=0.995
+[  323.1s] hwvir_s2 inj anyphase x2.00 (a0 0.497 mas) det=0.970 exc=1.000
+[  323.3s] hwvir_s2 best P=3769.2 e=0.60 a0=0.1510+-0.0960 mas; ephemeris fit a0=0.0508+-0.0442 (pred 0.2486)
+[  323.3s] VERDICT hwvir_s2 EXCLUDED
+[  323.3s] hwvir_s4 base 5p: N=60 clipped=0 jitter=0.0291 mas plx=5.6937+-0.0152
+[  323.5s] hwvir_s4 S_obs=5.759 at P=5100.0 e=0.70 (grid 375)
+[  348.4s] hwvir_s4 thresholds gauss=21.458 perm=14.861 p=0.4158/0.3508
+[  349.6s] hwvir_s4 inj etv x0.05 (a0 0.087 mas) det=0.000 exc=0.495
+[  350.8s] hwvir_s4 inj etv x0.10 (a0 0.174 mas) det=0.000 exc=0.575
+[  352.0s] hwvir_s4 inj etv x0.25 (a0 0.434 mas) det=0.020 exc=0.550
+[  353.2s] hwvir_s4 inj etv x0.50 (a0 0.868 mas) det=0.130 exc=0.670
+[  354.4s] hwvir_s4 inj etv x1.00 (a0 1.735 mas) det=0.110 exc=0.650
+[  355.8s] hwvir_s4 inj etv x2.00 (a0 3.471 mas) det=0.315 exc=0.810
+[  357.3s] hwvir_s4 inj anyphase x0.05 (a0 0.087 mas) det=0.000 exc=0.485
+[  358.7s] hwvir_s4 inj anyphase x0.10 (a0 0.174 mas) det=0.000 exc=0.560
+[  359.9s] hwvir_s4 inj anyphase x0.25 (a0 0.434 mas) det=0.050 exc=0.610
+[  361.1s] hwvir_s4 inj anyphase x0.50 (a0 0.868 mas) det=0.100 exc=0.660
+[  362.2s] hwvir_s4 inj anyphase x1.00 (a0 1.735 mas) det=0.195 exc=0.735
+[  363.4s] hwvir_s4 inj anyphase x2.00 (a0 3.471 mas) det=0.340 exc=0.820
+[  363.5s] hwvir_s4 best P=5351.2 e=0.90 a0=0.5529+-0.2836 mas; ephemeris fit a0=5.9653+-4.4897 (pred 1.7355)
+[  363.5s] VERDICT hwvir_s4 UPPER_LIMIT
+[  385.3s] v893sco gaiadr4.gaia_source: 3 rows
+[  385.3s] v893sco source_id 6039131391540808832
+[  399.6s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+6039131391540808832&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/pceb/v893sco-epochs.csv']
+[  399.6s] v893sco rows 68 -> points 61 ({'transits': 68, 'kept': 61, 'too_few_ccd': 7, 'ccd_total': 680, 'ccd_used': 536})
+[  399.7s] v893sco base 5p: N=61 clipped=0 jitter=0.0416 mas plx=8.0472+-0.0207
+[  399.8s] v893sco S_obs=1.653 at P=3353.0 e=0.40 (grid 225)
+[  417.1s] v893sco thresholds gauss=21.301 perm=16.634 p=0.911/0.8966
+[  418.3s] v893sco inj etv x0.05 (a0 0.019 mas) det=0.000 exc=0.540
+[  419.3s] v893sco inj etv x0.10 (a0 0.037 mas) det=0.000 exc=0.645
+[  420.1s] v893sco inj etv x0.25 (a0 0.094 mas) det=0.000 exc=0.785
+[  421.0s] v893sco inj etv x0.50 (a0 0.187 mas) det=0.050 exc=0.925
+[  422.0s] v893sco inj etv x1.00 (a0 0.374 mas) det=0.610 exc=1.000
+[  422.7s] v893sco inj etv x2.00 (a0 0.748 mas) det=0.990 exc=1.000
+[  423.3s] v893sco inj anyphase x0.05 (a0 0.019 mas) det=0.000 exc=0.540
+[  424.0s] v893sco inj anyphase x0.10 (a0 0.037 mas) det=0.000 exc=0.570
+[  424.7s] v893sco inj anyphase x0.25 (a0 0.094 mas) det=0.000 exc=0.750
+[  425.3s] v893sco inj anyphase x0.50 (a0 0.187 mas) det=0.075 exc=0.920
+[  426.0s] v893sco inj anyphase x1.00 (a0 0.374 mas) det=0.670 exc=1.000
+[  426.8s] v893sco inj anyphase x2.00 (a0 0.748 mas) det=0.975 exc=1.000
+[  426.9s] v893sco best P=3353.0 e=0.50 a0=0.0791+-0.1047 mas; ephemeris fit n/a
+[  426.9s] VERDICT v893sco EXCLUDED
+
+----- stderr -----

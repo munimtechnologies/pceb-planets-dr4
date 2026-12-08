@@ -1,0 +1,48 @@
+{
+ "project": "pceb-planets-dr4",
+ "version": "0.1.0",
+ "validated_flag": true,
+ "verdicts": {
+  "qsvir": "EXCLUDED",
+  "decvn": "EXCLUDED",
+  "rrcae": "UPPER_LIMIT",
+  "hwvir_s2": "EXCLUDED",
+  "hwvir_s4": "UPPER_LIMIT",
+  "v893sco": "EXCLUDED"
+ },
+ "a0_pred_mas": {
+  "qsvir": 6.128194158517186,
+  "decvn": 1.8486922422975038,
+  "rrcae": 1.3344688260500233,
+  "hwvir_s2": 0.24859426958175343,
+  "hwvir_s4": 1.7354694291556372,
+  "v893sco": 0.3740366330781839
+ },
+ "a0_95_exclusion_mas": {
+  "qsvir": {
+   "etv": 2.5738415465772175,
+   "anyphase": 1.9150606745366183
+  },
+  "decvn": {
+   "etv": 0.3594679360022923,
+   "anyphase": 0.363135976165581
+  },
+  "rrcae": {
+   "etv": 1.215319823724128,
+   "anyphase": 2.390923313339625
+  },
+  "hwvir_s2": {
+   "etv": 0.11792292275031893,
+   "anyphase": 0.11723479758684963
+  },
+  "hwvir_s4": {
+   "etv": null,
+   "anyphase": null
+  },
+  "v893sco": {
+   "etv": 0.24935775538545576,
+   "anyphase": 0.2571501852412513
+  }
+ },
+ "runtime_s": 426.92673110961914
+}

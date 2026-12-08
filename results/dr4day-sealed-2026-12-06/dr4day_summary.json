@@ -1,0 +1,188 @@
+{
+ "project": "near-misses Gaia DR4 day",
+ "version": "0.1.0",
+ "ce_outcome": "NOT_RUN",
+ "steps": [
+  {
+   "step": "validate",
+   "exit": 0,
+   "seconds": 54.1,
+   "tail": "an_yr': 4.921588098103269, 'median_sigma_mas': 0.0479576263664752, 'median_inflation': 1.2178129767866859}\n[    5.7s] source 4181040337841125632: {'source_id': 4181040337841125632, 'n_rows': 97, 'n_transits': 97, 'n_points': 72, 'ccd_total': 970, 'ccd_used': 637, 'too_few_ccd': 25, 'span_yr': 4.745299304714362, 'median_sigma_mas': 0.03736187714765005, 'median_inflation': 1.0}\n[    5.7s] source 4318465066420528000: {'source_id': 4318465066420528000, 'n_rows': 77, 'n_transits': 77, 'n_points': 63, 'ccd_total': 770, 'ccd_used': 558, 'too_few_ccd': 14, 'span_yr': 5.095158148657869, 'median_sigma_mas': 0.03546010251938463, 'median_inflation': 1.13333861977001}\n[    5.7s] source 435469040545191680: {'source_id': 435469040545191680, 'n_rows': 81, 'n_transits': 81, 'n_points': 74, 'ccd_total': 810, 'ccd_used': 649, 'too_few_ccd': 7, 'span_yr': 4.761013120050871, 'median_sigma_mas': 0.050203643520905714, 'median_inflation': 1.0}\n[    5.7s] source 60730287810150016: {'source_id': 60730287810150016, 'n_rows': 73, 'n_transits': 73, 'n_points': 70, 'ccd_total': 730, 'ccd_used': 608, 'too_few_ccd': 3, 'span_yr': 5.021369587688776, 'median_sigma_mas': 1.6306576230579457, 'median_inflation': 1.0}\n[    5.7s] gate block bh3_5p\n[    5.7s] gate block bh3_orbit\n[    6.7s] gate block hd114762_orbit\n[   12.9s] gate block gaia4_orbit\n[   22.1s] gate block qso1\n[   22.6s] gate block qso2\n[   22.9s] gate block qso3\n[   23.3s] gate block injection_recovery\n[   53.5s] VALIDATION VALIDATED (25/25 gates)\n",
+   "results": {
+    "validation.json": {
+     "verdict": "VALIDATED",
+     "n_passed": 25,
+     "n_gates": 25
+    }
+   }
+  },
+  {
+   "step": "proxima",
+   "exit": 0,
+   "seconds": 911.3,
+   "tail": "A_STRUCTURE=DATAMODEL_STANDARD -> ['/data/proxima/proxima-epochs.csv']\n[   15.2s] rows 194 -> points 164 ({'transits': 194, 'kept': 164, 'too_few_ccd': 30, 'ccd_total': 1940, 'ccd_used': 1456})\n[   15.3s] 5p: N=164 clipped=0 jitter=0.0638 mas plx=768.0311+-0.0170\n[   18.1s] S_obs=35.113 at P=1600 e=0.30\n[  323.6s] thresholds gauss=19.156 perm=20.064  p=0.0004998/0.0004998\n[  338.5s] inj iso m=1.0 det=0.970 exc=0.705\n[  354.7s] inj iso m=2.5 det=0.905 exc=0.760\n[  369.5s] inj iso m=4.0 det=0.965 exc=0.905\n[  383.1s] inj iso m=5.8 det=1.000 exc=0.985\n[  396.2s] inj iso m=8.0 det=1.000 exc=1.000\n[  409.1s] inj iso m=12.0 det=1.000 exc=1.000\n[  422.3s] inj iso m=18.0 det=1.000 exc=1.000\n[  435.7s] inj iso m=25.0 det=1.000 exc=1.000\n[  448.8s] inj edge m=1.0 det=1.000 exc=0.535\n[  461.6s] inj edge m=2.5 det=0.965 exc=0.690\n[  474.6s] inj edge m=4.0 det=0.955 exc=0.810\n[  488.2s] inj edge m=5.8 det=1.000 exc=0.975\n[  501.5s] inj edge m=8.0 det=1.000 exc=0.995\n[  515.2s] inj edge m=12.0 det=1.000 exc=1.000\n[  531.5s] inj edge m=18.0 det=1.000 exc=1.000\n[  549.5s] inj edge m=25.0 det=1.000 exc=1.000\n[  566.5s] inj k20 m=1.0 det=1.000 exc=1.000\n[  582.8s] inj k20 m=2.5 det=1.000 exc=1.000\n[  599.5s] inj k20 m=4.0 det=1.000 exc=1.000\n[  620.9s] inj k20 m=5.8 det=1.000 exc=1.000\n[  642.1s] inj k20 m=8.0 det=1.000 exc=1.000\n[  662.8s] inj k20 m=12.0 det=1.000 exc=1.000\n[  686.3s] inj k20 m=18.0 det=1.000 exc=1.000\n[  707.3s] inj k20 m=25.0 det=1.000 exc=1.000\n[  910.7s] VERDICT DETECTED\n",
+   "results": {
+    "results.json": {
+     "verdict": "DETECTED",
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "step": "radio",
+   "exit": 0,
+   "seconds": 555.0,
+   "tail": "s from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/radio/tvlm513-epochs.csv']\n[  267.2s] tvlm513 rows 133 -> points 129 ({'transits': 133, 'kept': 129, 'too_few_ccd': 4, 'ccd_total': 1330, 'ccd_used': 1128})\n[  267.2s] tvlm513 base 5p: N=129 clipped=0 jitter=0.1985 mas plx=93.5277+-0.0650\n[  269.4s] tvlm513 S_obs=6.055 at P=190.0 e=0.30 (grid 1332)\n[  459.4s] tvlm513 thresholds gauss=24.049 perm=24.203 p=0.7046/0.7276\n[  466.9s] tvlm513 inj pub x0.25 (a0 0.036 mas) det=0.000 exc=0.140\n[  476.2s] tvlm513 inj pub x0.50 (a0 0.072 mas) det=0.000 exc=0.280\n[  485.1s] tvlm513 inj pub x0.75 (a0 0.109 mas) det=0.000 exc=0.380\n[  493.4s] tvlm513 inj pub x1.00 (a0 0.145 mas) det=0.005 exc=0.645\n[  501.6s] tvlm513 inj pub x1.50 (a0 0.217 mas) det=0.090 exc=1.000\n[  509.4s] tvlm513 inj pub x2.00 (a0 0.290 mas) det=0.620 exc=1.000\n[  516.5s] tvlm513 inj iso x0.25 (a0 0.036 mas) det=0.000 exc=0.600\n[  524.2s] tvlm513 inj iso x0.50 (a0 0.072 mas) det=0.000 exc=0.580\n[  531.3s] tvlm513 inj iso x0.75 (a0 0.109 mas) det=0.000 exc=0.780\n[  539.3s] tvlm513 inj iso x1.00 (a0 0.145 mas) det=0.135 exc=0.895\n[  546.3s] tvlm513 inj iso x1.50 (a0 0.217 mas) det=0.410 exc=1.000\n[  553.5s] tvlm513 inj iso x2.00 (a0 0.290 mas) det=0.795 exc=1.000\n[  553.7s] tvlm513 best P=190.02 e=0.80 a0=0.2898+-0.1157 mas; template k=-0.570+-0.308\n[  553.7s] VERDICT tvlm513 UPPER_LIMIT\n",
+   "results": {
+    "results_gj896a.json": {
+     "verdict": "EXCLUDED",
+     "status": "ok"
+    },
+    "results_tvlm513.json": {
+     "verdict": "UPPER_LIMIT",
+     "status": "ok"
+    },
+    "summary_radio.json": {
+     "verdicts": {
+      "gj896a": "EXCLUDED",
+      "tvlm513": "UPPER_LIMIT"
+     }
+    }
+   }
+  },
+  {
+   "step": "pceb",
+   "exit": 0,
+   "seconds": 427.4,
+   "tail": "ps://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+6039131391540808832&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/pceb/v893sco-epochs.csv']\n[  399.6s] v893sco rows 68 -> points 61 ({'transits': 68, 'kept': 61, 'too_few_ccd': 7, 'ccd_total': 680, 'ccd_used': 536})\n[  399.7s] v893sco base 5p: N=61 clipped=0 jitter=0.0416 mas plx=8.0472+-0.0207\n[  399.8s] v893sco S_obs=1.653 at P=3353.0 e=0.40 (grid 225)\n[  417.1s] v893sco thresholds gauss=21.301 perm=16.634 p=0.911/0.8966\n[  418.3s] v893sco inj etv x0.05 (a0 0.019 mas) det=0.000 exc=0.540\n[  419.3s] v893sco inj etv x0.10 (a0 0.037 mas) det=0.000 exc=0.645\n[  420.1s] v893sco inj etv x0.25 (a0 0.094 mas) det=0.000 exc=0.785\n[  421.0s] v893sco inj etv x0.50 (a0 0.187 mas) det=0.050 exc=0.925\n[  422.0s] v893sco inj etv x1.00 (a0 0.374 mas) det=0.610 exc=1.000\n[  422.7s] v893sco inj etv x2.00 (a0 0.748 mas) det=0.990 exc=1.000\n[  423.3s] v893sco inj anyphase x0.05 (a0 0.019 mas) det=0.000 exc=0.540\n[  424.0s] v893sco inj anyphase x0.10 (a0 0.037 mas) det=0.000 exc=0.570\n[  424.7s] v893sco inj anyphase x0.25 (a0 0.094 mas) det=0.000 exc=0.750\n[  425.3s] v893sco inj anyphase x0.50 (a0 0.187 mas) det=0.075 exc=0.920\n[  426.0s] v893sco inj anyphase x1.00 (a0 0.374 mas) det=0.670 exc=1.000\n[  426.8s] v893sco inj anyphase x2.00 (a0 0.748 mas) det=0.975 exc=1.000\n[  426.9s] v893sco best P=3353.0 e=0.50 a0=0.0791+-0.1047 mas; ephemeris fit n/a\n[  426.9s] VERDICT v893sco EXCLUDED\n",
+   "results": {
+    "results_decvn.json": {
+     "verdict": "EXCLUDED",
+     "status": "ok"
+    },
+    "results_hwvir_s2.json": {
+     "verdict": "EXCLUDED",
+     "status": "ok"
+    },
+    "results_hwvir_s4.json": {
+     "verdict": "UPPER_LIMIT",
+     "status": "ok"
+    },
+    "results_qsvir.json": {
+     "verdict": "EXCLUDED",
+     "status": "ok"
+    },
+    "results_rrcae.json": {
+     "verdict": "UPPER_LIMIT",
+     "status": "ok"
+    },
+    "results_v893sco.json": {
+     "verdict": "EXCLUDED",
+     "status": "ok"
+    },
+    "summary_etv.json": {
+     "verdicts": {
+      "qsvir": "EXCLUDED",
+      "decvn": "EXCLUDED",
+      "rrcae": "UPPER_LIMIT",
+      "hwvir_s2": "EXCLUDED",
+      "hwvir_s4": "UPPER_LIMIT",
+      "v893sco": "EXCLUDED"
+     }
+    }
+   }
+  },
+  {
+   "step": "gj3512",
+   "exit": 0,
+   "seconds": 60.5,
+   "tail": "[   13.8s] gj3512 gaiadr4.gaia_source: 1 rows\n[   13.8s] gj3512 source_id 1040827088726734976\n[   59.0s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/gj3512/gj3512-epochs.csv']\n[   59.0s] gj3512 rows 141 -> points 127 ({'transits': 141, 'kept': 127, 'too_few_ccd': 14, 'ccd_total': 1410, 'ccd_used': 1122})\n[   59.4s] gj3512 b: dchi2=32.0 (expected at min mass 26.5) a0=0.1030 mas i=47.3 m_true=0.569 [0.502, 0.710] MJ z=1.39\n[   59.7s] gj3512 c: dchi2=859.6 (expected at min mass 833.8) a0=0.6381 mas i=89.6 m_true=0.455 [0.432, 0.477] MJ z=0.11\n[   59.7s] VERDICT GJ 3512 b TRUE_MASS_MEASURED\n[   59.7s] VERDICT GJ 3512 c TRUE_MASS_MEASURED\n",
+   "results": {
+    "results_gj3512.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED",
+      "c": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "step": "gj3512a1",
+   "exit": 0,
+   "seconds": 205.4,
+   "tail": "73 gaiadr4.gaia_source: 1 rows\n[  112.0s] gj9773 source_id 2723557788822526720\n[  145.9s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2723557788822526720&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/gj3512a1/gj9773-epochs.csv']\n[  146.0s] gj9773 rows 77 -> points 69 ({'transits': 77, 'kept': 69, 'too_few_ccd': 8, 'ccd_total': 770, 'ccd_used': 603})\n[  146.2s] gj9773 b: dchi2=5.3 (expected at min mass 5.3) a0=0.3019 mas i=90.9 m_true=0.555 [0.536, 0.582] MJ z=0.76\n[  146.5s] gj9773 b: dchi2=5.3 (expected at min mass 3.5) a0=0.2963 mas i=90.6 m_true=0.555 [0.536, 0.581] MJ z=0.73\n[  146.5s] VERDICT GJ 9773 b NOT_DETECTED\n[  169.9s] gj3512 gaiadr4.gaia_source: 1 rows\n[  169.9s] gj3512 source_id 1040827088726734976\n[  204.3s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/gj3512a1/gj3512-epochs.csv']\n[  204.3s] gj3512 rows 141 -> points 127 ({'transits': 141, 'kept': 127, 'too_few_ccd': 14, 'ccd_total': 1410, 'ccd_used': 1122})\n[  204.7s] gj3512 b: dchi2=32.0 (expected at min mass 26.5) a0=0.1030 mas i=47.3 m_true=0.569 [0.502, 0.710] MJ z=1.39\n[  205.0s] gj3512 c: dchi2=859.6 (expected at min mass 833.8) a0=0.6381 mas i=89.6 m_true=0.455 [0.432, 0.477] MJ z=0.11\n[  205.0s] VERDICT GJ 3512 b TRUE_MASS_MEASURED\n[  205.0s] VERDICT GJ 3512 c TRUE_MASS_MEASURED\n",
+   "results": {
+    "results_a1_gj317.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED",
+      "c": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    },
+    "results_a1_gj3512.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED",
+      "c": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    },
+    "results_a1_gj463.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    },
+    "results_a1_gj9773.json": {
+     "verdicts": {
+      "b": "NOT_DETECTED"
+     },
+     "status": "ok"
+    },
+    "results_a1_summary.json": {}
+   }
+  },
+  {
+   "step": "gj3512ce",
+   "exit": 0,
+   "seconds": 32.8,
+   "tail": "[    0.4s] gj317 b: dchi2=247.8 (expected at min mass 188.2) a0=0.2968 mas i=73.7 m_true=1.761 [1.705, 1.829] MJ z=0.56\n[    0.6s] gj317 c: dchi2=153.0 (expected at min mass 90.3) a0=1.2823 mas i=78.6 m_true=1.532 [1.427, 1.816] MJ z=0.75\n[    9.9s] SYSTEM gj317 ok\n[   10.2s] gj463 b: dchi2=806.4 (expected at min mass 28.0) a0=0.9595 mas i=163.9 m_true=3.106 [2.548, 4.186] MJ z=0.52\n[   15.7s] SYSTEM gj463 ok\n[   16.0s] gj9773 b: dchi2=5.3 (expected at min mass 5.3) a0=0.3019 mas i=90.9 m_true=0.555 [0.536, 0.582] MJ z=0.76\n[   16.2s] gj9773 b: dchi2=5.3 (expected at min mass 3.5) a0=0.2963 mas i=90.6 m_true=0.555 [0.536, 0.581] MJ z=0.73\n[   16.5s] gj9773 b: dchi2=5.3 (expected at min mass 3.5) a0=0.2963 mas i=90.6 m_true=0.555 [0.536, 0.581] MJ z=0.73\n[   16.5s] SYSTEM gj9773 ok\n[   16.8s] gj3512 b: dchi2=32.0 (expected at min mass 26.5) a0=0.1030 mas i=47.3 m_true=0.569 [0.502, 0.710] MJ z=1.39\n[   17.1s] gj3512 c: dchi2=859.6 (expected at min mass 833.8) a0=0.6381 mas i=89.6 m_true=0.455 [0.432, 0.477] MJ z=0.11\n[   32.3s] SYSTEM gj3512 ok\n",
+   "results": {
+    "results_ce_dr4_gj317.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED",
+      "c": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    },
+    "results_ce_dr4_gj3512.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED",
+      "c": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    },
+    "results_ce_dr4_gj463.json": {
+     "verdicts": {
+      "b": "TRUE_MASS_MEASURED"
+     },
+     "status": "ok"
+    },
+    "results_ce_dr4_gj9773.json": {
+     "verdicts": {
+      "b": "NOT_DETECTED"
+     },
+     "status": "ok"
+    },
+    "results_ce_dr4_summary.json": {}
+   }
+  }
+ ],
+ "preflight": {
+  "ok": true,
+  "detail": "source_id\n2206764027867431936\n"
+ },
+ "validated": true,
+ "runtime_s": 2247.4,
+ "outcome": "RAN"
+}

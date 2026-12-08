@@ -1,0 +1,133 @@
+{
+ "project": "gj3512-giants-dr4 amendment 2",
+ "version": "0.1.0",
+ "ce_outcome": "NOT_RUN",
+ "validated_flag": true,
+ "systems": {
+  "gj317": {
+   "status": "ok",
+   "verdicts": {
+    "b": "TRUE_MASS_MEASURED",
+    "c": "TRUE_MASS_MEASURED"
+   },
+   "checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 33.9,
+      "mass_pred_mjup": 3.03,
+      "check": "DISAGREES",
+      "inc_offset_sigma": -8.12678193497413,
+      "mass_in_dr4_95": false
+     }
+    ],
+    "c": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 33.9,
+      "mass_pred_mjup": 2.56,
+      "check": "AGREES",
+      "inc_offset_sigma": -2.3246749478886017,
+      "mass_in_dr4_95": true
+     }
+    ]
+   }
+  },
+  "gj463": {
+   "status": "ok",
+   "verdicts": {
+    "b": "TRUE_MASS_MEASURED"
+   },
+   "checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 21.8,
+      "mass_pred_mjup": 4.44,
+      "check": "AGREES",
+      "inc_offset_sigma": -1.2183040544330892,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Sozzetti 2023 (A&A 670, L17), prograde",
+      "inc_fold_pred": 27.0,
+      "mass_pred_mjup": 3.4,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.6049727478472461,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Sozzetti 2023 (A&A 670, L17), retrograde",
+      "inc_fold_pred": 28.0,
+      "mass_pred_mjup": 3.6,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.48702441965766086,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Piccinini+2026 (arXiv:2601.09401), prograde",
+      "inc_fold_pred": 27.7,
+      "mass_pred_mjup": 3.3,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.5224089181145365,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Piccinini+2026 (arXiv:2601.09401), retrograde",
+      "inc_fold_pred": 27.7,
+      "mass_pred_mjup": 3.4,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.5224089181145365,
+      "mass_in_dr4_95": true
+     }
+    ]
+   }
+  },
+  "gj9773": {
+   "status": "ok",
+   "verdicts": {
+    "b": "NOT_DETECTED"
+   },
+   "checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 22.3,
+      "mass_pred_mjup": 1.43,
+      "check": "NOT_EVALUATED"
+     }
+    ]
+   }
+  },
+  "gj3512": {
+   "status": "ok",
+   "verdicts": {
+    "b": "TRUE_MASS_MEASURED",
+    "c": "TRUE_MASS_MEASURED"
+   },
+   "checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 36.0,
+      "mass_pred_mjup": 0.78,
+      "check": "AGREES",
+      "inc_offset_sigma": -1.476845409286034,
+      "mass_in_dr4_95": true
+     }
+    ],
+    "c": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 36.0,
+      "mass_pred_mjup": 0.77,
+      "check": "DISAGREES",
+      "inc_offset_sigma": -19.355043684656906,
+      "mass_in_dr4_95": false
+     }
+    ]
+   }
+  }
+ },
+ "runtime_s": 32.303020000457764
+}

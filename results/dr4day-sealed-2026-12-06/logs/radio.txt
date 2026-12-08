@@ -1,0 +1,45 @@
+[   11.3s] gj896a gaiadr4.gaia_source: 2 rows
+[   32.8s] TAP gaiadr4.gaia_source_lite failed: HTTP Error 400: 400
+[   32.8s] gj896a source_id 2824770686019003904
+[   91.3s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+2824770686019003904&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/radio/gj896a-epochs.csv']
+[   91.3s] gj896a rows 82 -> points 59 ({'transits': 82, 'kept': 59, 'too_few_ccd': 23, 'ccd_total': 820, 'ccd_used': 521})
+[   91.3s] gj896a base 9p: N=59 clipped=0 jitter=0.0623 mas plx=159.7737+-0.0217
+[   92.5s] gj896a S_obs=1.751 at P=300.0 e=0.60 (grid 1519)
+[  178.9s] gj896a thresholds gauss=22.730 perm=17.122 p=0.994/0.9905
+[  183.3s] gj896a inj pub x0.25 (a0 0.128 mas) det=0.990 exc=1.000
+[  187.7s] gj896a inj pub x0.50 (a0 0.255 mas) det=1.000 exc=1.000
+[  192.2s] gj896a inj pub x0.75 (a0 0.383 mas) det=1.000 exc=1.000
+[  196.8s] gj896a inj pub x1.00 (a0 0.510 mas) det=1.000 exc=1.000
+[  201.3s] gj896a inj pub x1.50 (a0 0.765 mas) det=1.000 exc=1.000
+[  205.3s] gj896a inj pub x2.00 (a0 1.020 mas) det=1.000 exc=1.000
+[  209.5s] gj896a inj iso x0.25 (a0 0.128 mas) det=0.830 exc=1.000
+[  214.4s] gj896a inj iso x0.50 (a0 0.255 mas) det=1.000 exc=1.000
+[  219.7s] gj896a inj iso x0.75 (a0 0.383 mas) det=1.000 exc=1.000
+[  224.1s] gj896a inj iso x1.00 (a0 0.510 mas) det=1.000 exc=1.000
+[  228.6s] gj896a inj iso x1.50 (a0 0.765 mas) det=1.000 exc=1.000
+[  233.5s] gj896a inj iso x2.00 (a0 1.020 mas) det=1.000 exc=1.000
+[  233.9s] gj896a best P=300.00 e=0.80 a0=0.0588+-0.0476 mas; template k=0.022+-0.045
+[  234.4s] VERDICT gj896a EXCLUDED
+[  251.5s] tvlm513 gaiadr4.gaia_source: 1 rows
+[  251.5s] tvlm513 source_id 1262763648230973440
+[  267.1s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1262763648230973440&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/radio/tvlm513-epochs.csv']
+[  267.2s] tvlm513 rows 133 -> points 129 ({'transits': 133, 'kept': 129, 'too_few_ccd': 4, 'ccd_total': 1330, 'ccd_used': 1128})
+[  267.2s] tvlm513 base 5p: N=129 clipped=0 jitter=0.1985 mas plx=93.5277+-0.0650
+[  269.4s] tvlm513 S_obs=6.055 at P=190.0 e=0.30 (grid 1332)
+[  459.4s] tvlm513 thresholds gauss=24.049 perm=24.203 p=0.7046/0.7276
+[  466.9s] tvlm513 inj pub x0.25 (a0 0.036 mas) det=0.000 exc=0.140
+[  476.2s] tvlm513 inj pub x0.50 (a0 0.072 mas) det=0.000 exc=0.280
+[  485.1s] tvlm513 inj pub x0.75 (a0 0.109 mas) det=0.000 exc=0.380
+[  493.4s] tvlm513 inj pub x1.00 (a0 0.145 mas) det=0.005 exc=0.645
+[  501.6s] tvlm513 inj pub x1.50 (a0 0.217 mas) det=0.090 exc=1.000
+[  509.4s] tvlm513 inj pub x2.00 (a0 0.290 mas) det=0.620 exc=1.000
+[  516.5s] tvlm513 inj iso x0.25 (a0 0.036 mas) det=0.000 exc=0.600
+[  524.2s] tvlm513 inj iso x0.50 (a0 0.072 mas) det=0.000 exc=0.580
+[  531.3s] tvlm513 inj iso x0.75 (a0 0.109 mas) det=0.000 exc=0.780
+[  539.3s] tvlm513 inj iso x1.00 (a0 0.145 mas) det=0.135 exc=0.895
+[  546.3s] tvlm513 inj iso x1.50 (a0 0.217 mas) det=0.410 exc=1.000
+[  553.5s] tvlm513 inj iso x2.00 (a0 0.290 mas) det=0.795 exc=1.000
+[  553.7s] tvlm513 best P=190.02 e=0.80 a0=0.2898+-0.1157 mas; template k=-0.570+-0.308
+[  553.7s] VERDICT tvlm513 UPPER_LIMIT
+
+----- stderr -----

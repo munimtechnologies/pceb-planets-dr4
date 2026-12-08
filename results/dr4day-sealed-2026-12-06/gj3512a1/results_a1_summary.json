@@ -1,0 +1,174 @@
+{
+ "project": "gj3512-giants-dr4 amendment 1",
+ "version": "0.2.0",
+ "validated_flag": true,
+ "systems": {
+  "gj317": {
+   "status": "ok",
+   "verdicts": {
+    "b": "TRUE_MASS_MEASURED",
+    "c": "TRUE_MASS_MEASURED"
+   },
+   "prediction_checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 33.9,
+      "mass_pred_mjup": 3.03,
+      "check": "DISAGREES",
+      "inc_offset_sigma": -8.12678193497413,
+      "mass_in_dr4_95": false
+     }
+    ],
+    "c": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 33.9,
+      "mass_pred_mjup": 2.56,
+      "check": "AGREES",
+      "inc_offset_sigma": -2.3246749478886017,
+      "mass_in_dr4_95": true
+     }
+    ]
+   },
+   "mutual_inclination": {
+    "n": 4000,
+    "same": {
+     "median": 30.240075092742245,
+     "p16": 13.852230718624313,
+     "p84": 112.8696406529136,
+     "p02": 4.952622109870143,
+     "p98": 151.69226912013502
+    },
+    "flipped": {
+     "median": 146.69961896337995,
+     "p16": 59.619434529704,
+     "p84": 162.97961089660583,
+     "p02": 21.454549099376173,
+     "p98": 173.26476343807397
+    },
+    "point_same_deg": 12.116181021139951,
+    "point_flipped_deg": 150.11188991437916,
+    "rv_branch": "same"
+   }
+  },
+  "gj463": {
+   "status": "ok",
+   "verdicts": {
+    "b": "TRUE_MASS_MEASURED"
+   },
+   "prediction_checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 21.8,
+      "mass_pred_mjup": 4.44,
+      "check": "AGREES",
+      "inc_offset_sigma": -1.2183040544330892,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Sozzetti 2023 (A&A 670, L17), prograde",
+      "inc_fold_pred": 27.0,
+      "mass_pred_mjup": 3.4,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.6049727478472461,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Sozzetti 2023 (A&A 670, L17), retrograde",
+      "inc_fold_pred": 28.0,
+      "mass_pred_mjup": 3.6,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.48702441965766086,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Piccinini+2026 (arXiv:2601.09401), prograde",
+      "inc_fold_pred": 27.7,
+      "mass_pred_mjup": 3.3,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.5224089181145365,
+      "mass_in_dr4_95": true
+     },
+     {
+      "ref": "Piccinini+2026 (arXiv:2601.09401), retrograde",
+      "inc_fold_pred": 27.7,
+      "mass_pred_mjup": 3.4,
+      "check": "AGREES",
+      "inc_offset_sigma": -0.5224089181145365,
+      "mass_in_dr4_95": true
+     }
+    ]
+   },
+   "mutual_inclination": null
+  },
+  "gj9773": {
+   "status": "ok",
+   "verdicts": {
+    "b": "NOT_DETECTED"
+   },
+   "prediction_checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 22.3,
+      "mass_pred_mjup": 1.43,
+      "check": "NOT_EVALUATED"
+     }
+    ]
+   },
+   "mutual_inclination": null
+  },
+  "gj3512": {
+   "status": "ok",
+   "verdicts": {
+    "b": "TRUE_MASS_MEASURED",
+    "c": "TRUE_MASS_MEASURED"
+   },
+   "prediction_checks": {
+    "b": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 36.0,
+      "mass_pred_mjup": 0.78,
+      "check": "AGREES",
+      "inc_offset_sigma": -1.476845409286034,
+      "mass_in_dr4_95": true
+     }
+    ],
+    "c": [
+     {
+      "ref": "Morales+2025 Table 13",
+      "inc_fold_pred": 36.0,
+      "mass_pred_mjup": 0.77,
+      "check": "DISAGREES",
+      "inc_offset_sigma": -19.355043684656906,
+      "mass_in_dr4_95": false
+     }
+    ]
+   },
+   "mutual_inclination": {
+    "n": 4000,
+    "same": {
+     "median": 44.220621239023686,
+     "p16": 29.105989716008427,
+     "p84": 65.15954319886859,
+     "p02": 17.859931022118,
+     "p98": 99.16659929984442
+    },
+    "flipped": {
+     "median": 135.18813842209585,
+     "p16": 114.8770682938071,
+     "p84": 149.22241761690563,
+     "p02": 82.3411578457264,
+     "p98": 160.16895285329684
+    },
+    "point_same_deg": 44.09686567306425,
+    "point_flipped_deg": 135.19254680322956,
+    "rv_branch": "same"
+   }
+  }
+ },
+ "runtime_s": 205.0199363231659
+}

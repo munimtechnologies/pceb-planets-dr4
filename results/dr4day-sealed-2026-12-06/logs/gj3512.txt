@@ -1,0 +1,10 @@
+[   13.8s] gj3512 gaiadr4.gaia_source: 1 rows
+[   13.8s] gj3512 source_id 1040827088726734976
+[   59.0s] epochs from https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=Gaia+DR4+1040827088726734976&FORMAT=CSV&RELEASE=Gaia+DR4&DATA_STRUCTURE=DATAMODEL_STANDARD -> ['/data/gj3512/gj3512-epochs.csv']
+[   59.0s] gj3512 rows 141 -> points 127 ({'transits': 141, 'kept': 127, 'too_few_ccd': 14, 'ccd_total': 1410, 'ccd_used': 1122})
+[   59.4s] gj3512 b: dchi2=32.0 (expected at min mass 26.5) a0=0.1030 mas i=47.3 m_true=0.569 [0.502, 0.710] MJ z=1.39
+[   59.7s] gj3512 c: dchi2=859.6 (expected at min mass 833.8) a0=0.6381 mas i=89.6 m_true=0.455 [0.432, 0.477] MJ z=0.11
+[   59.7s] VERDICT GJ 3512 b TRUE_MASS_MEASURED
+[   59.7s] VERDICT GJ 3512 c TRUE_MASS_MEASURED
+
+----- stderr -----

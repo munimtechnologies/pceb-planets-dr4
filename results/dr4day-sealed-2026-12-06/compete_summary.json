@@ -1,0 +1,151 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "near-misses-dr4day-v2",
+ "id": "5849bd77bdb5",
+ "field": "near-misses",
+ "run": "20261204T221922Z-near-misses",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-06T08:17:37.433343+00:00",
+ "finished_at": "2026-12-06T09:05:04.152299+00:00",
+ "duration_seconds": 2846,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 720
+ },
+ "peak_memory_gb": 0.09,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-git",
+   "cmd": "git clone https://github.com/munimtechnologies/gj3512-giants-dr4 /tmp/g",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "setup-02-git",
+   "cmd": "git clone https://github.com/munimtechnologies/proxima-c-dr4 /tmp/p",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "setup-03-git",
+   "cmd": "git clone https://github.com/munimtechnologies/radio-planets-dr4 /tmp/r",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "setup-04-git",
+   "cmd": "git clone https://github.com/munimtechnologies/pceb-planets-dr4 /tmp/e",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "setup-05-python",
+   "cmd": "python -c \"import os,shutil; [(os.makedirs(os.path.dirname(d) or '.', exist_ok=True), shutil.copy2(os.path.join(r, f), d)) for s in ('/tmp/g','/tmp/p','/tmp/r','/tmp/e') for r, _, fs in os.walk(s) if '.git' not in r for f in fs for d in [os.path.relpath(os.path.join(r, f), s)] if not os.path.exists(d)]\"",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "setup-06-pip",
+   "cmd": "pip install astropy",
+   "exit": 0,
+   "seconds": 14
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_dr4day test_io_gaia test_gaiaorb test_radio test_etv test_rvdr4 test_rvdr4_a1 test_rvincl test_ce_dr4",
+   "exit": 0,
+   "seconds": 38
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python dr4day.py --data-dir /data --out-dir /out --ce-outcome NOT_RUN",
+   "exit": 0,
+   "seconds": 2248
+  }
+ ],
+ "out_files": [
+  "dr4day_summary.json",
+  "gj3512/points_gj3512.csv",
+  "gj3512/results_gj3512.json",
+  "gj3512a1/points_gj317.csv",
+  "gj3512a1/points_gj3512.csv",
+  "gj3512a1/points_gj463.csv",
+  "gj3512a1/points_gj9773.csv",
+  "gj3512a1/results_a1_gj317.json",
+  "gj3512a1/results_a1_gj3512.json",
+  "gj3512a1/results_a1_gj463.json",
+  "gj3512a1/results_a1_gj9773.json",
+  "gj3512a1/results_a1_summary.json",
+  "gj3512ce/results_ce_dr4_gj317.json",
+  "gj3512ce/results_ce_dr4_gj3512.json",
+  "gj3512ce/results_ce_dr4_gj463.json",
+  "gj3512ce/results_ce_dr4_gj9773.json",
+  "gj3512ce/results_ce_dr4_summary.json",
+  "logs/gj3512.txt",
+  "logs/gj3512a1.txt",
+  "logs/gj3512ce.txt",
+  "logs/pceb.txt",
+  "logs/proxima.txt",
+  "logs/radio.txt",
+  "logs/validate.txt",
+  "pceb/injections_decvn.csv",
+  "pceb/injections_hwvir_s2.csv",
+  "pceb/injections_hwvir_s4.csv",
+  "pceb/injections_qsvir.csv",
+  "pceb/injections_rrcae.csv",
+  "pceb/injections_v893sco.csv",
+  "pceb/periodogram_decvn.csv",
+  "pceb/periodogram_hwvir_s2.csv",
+  "pceb/periodogram_hwvir_s4.csv",
+  "pceb/periodogram_qsvir.csv",
+  "pceb/periodogram_rrcae.csv",
+  "pceb/periodogram_v893sco.csv",
+  "pceb/points_decvn.csv",
+  "pceb/points_hwvir.csv",
+  "pceb/points_qsvir.csv",
+  "pceb/points_rrcae.csv",
+  "pceb/points_v893sco.csv",
+  "pceb/results_decvn.json",
+  "pceb/results_hwvir_s2.json",
+  "pceb/results_hwvir_s4.json",
+  "pceb/results_qsvir.json",
+  "pceb/results_rrcae.json",
+  "pceb/results_v893sco.json",
+  "pceb/summary_etv.json",
+  "proxima/injections.csv",
+  "proxima/periodogram.csv",
+  "proxima/points.csv",
+  "proxima/results.json",
+  "radio/injections_gj896a.csv",
+  "radio/injections_tvlm513.csv",
+  "radio/periodogram_gj896a.csv",
+  "radio/periodogram_tvlm513.csv",
+  "radio/points_gj896a.csv",
+  "radio/points_tvlm513.csv",
+  "radio/results_gj896a.json",
+  "radio/results_tvlm513.json",
+  "radio/summary_radio.json",
+  "validate/gates.csv",
+  "validate/sources.csv",
+  "validate/validation.json"
+ ],
+ "out_files_total": 64,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] [    0.9s] PREFLIGHT True source_id\n2206764027867431936\n\n[    0.9s] STEP validate: /usr/local/bin/python validate_job.py --data-dir /data/validate --out-dir /out/validate --skip-rehearsal\n[   55.0s] STEP validate exit 0\n[   55.0s] VALIDATED True\n[   55.0s] STEP proxima: /usr/local/bin/python proxima_job.py --data-dir /data/proxima --out-dir /out/proxima --validated\n[  966.3s] STEP proxima exit 0\n[  966.3s] STEP radio: /usr/local/bin/python radio_job.py --data-dir /data/radio --out-dir /out/radio --validated\n[ 1521.2s] STEP radio exit 0\n[ 1521.3s] STEP pceb: /usr/local/bin/python etv_job.py --data-dir /data/pceb --out-dir /out/pceb --validated\n[ 1948.7s] STEP pceb exit 0\n[ 1948.7s] STEP gj3512: /usr/local/bin/python rv_job.py --data-dir /data/gj3512 --out-dir /out/gj3512 --validated\n[ 2009.2s] STEP gj3512 exit 0\n[ 2009.2s] STEP gj3512a1: /usr/local/bin/python rv_job_a1.py --data-dir /data/gj3512a1 --out-dir /out/gj3512a1 --validated\n[ 2214.6s] STEP gj3512a1 exit 0\n[ 2214.6s] STEP gj3512ce: /usr/local/bin/python ce_dr4.py --points-dir /out/gj3512a1 --out-dir /out/gj3512ce --ce-outcome NOT_RUN --validated\n[ 2247.4s] STEP gj3512ce exit 0\n[ 2247.4s] OUTCOME RAN\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261204T221922Z-near-misses\\rerun\\dr4day)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-dr4day, kept for later jobs)"
+ },
+ "note": ""
+}
