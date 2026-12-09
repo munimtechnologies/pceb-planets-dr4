@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Gaia DR4 excludes the inner brown dwarf claimed around V470 Cam"
+abstract: "In a test frozen before its data were read, five years of DR4 positions of the evolved binary V470 Cam show none of the wobble its claimed 28-Jupiter-mass inner companion would cause. Five more eclipse-timing claims get upper limits; none is confirmed. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/pceb-planets-dr4"
+url: "https://www.munimtech.com/research/gaia-dr4-excludes-v470-cam-inner-brown-dwarf"
+keywords:
+  - "Negative result"
+  - "Numerical"
+  - "Pre-registered"
+  - "Space"
+references:
+  - type: article
+    title: "Gaia DR4 excludes the inner brown dwarf claimed around V470 Cam"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/gaia-dr4-excludes-v470-cam-inner-brown-dwarf"
