@@ -1,0 +1,130 @@
+{
+ "validation_verdict": "VALIDATED",
+ "validation_ok": true,
+ "verdicts": {
+  "v471tau": {
+   "verdict": "UPPER_LIMIT",
+   "status": "ok",
+   "S_obs": 10.876785032730819,
+   "threshold": 19.718487222016215,
+   "frac_above_observed_at_claim": {
+    "etv": 0.955,
+    "anyphase": 0.935
+   },
+   "a0_pred_mas": 5.872154103531171,
+   "a0_band_mas": [
+    2.348861641412468,
+    18.79089313129975
+   ],
+   "best_fit_a0_mas": 0.7489058092019698,
+   "n_transits": 65,
+   "label": "independent confirmation of Hardy+2015 and Baycroft+2023, not a first"
+  },
+  "htcas": {
+   "verdict": "UPPER_LIMIT",
+   "status": "ok",
+   "S_obs": 4.265866830450455,
+   "threshold": 19.060737780265267,
+   "frac_above_observed_at_claim": {
+    "etv": 0.75,
+    "anyphase": 0.81
+   },
+   "a0_pred_mas": 1.1090926482974932,
+   "a0_band_mas": [
+    0.44363705931899716,
+    3.5490964745519786
+   ],
+   "best_fit_a0_mas": 0.8202865418789854,
+   "n_transits": 112
+  },
+  "oycar": {
+   "verdict": "UPPER_LIMIT",
+   "status": "ok",
+   "S_obs": 5.244340509933064,
+   "threshold": 20.71312069119202,
+   "frac_above_observed_at_claim": {
+    "etv": 0.945,
+    "anyphase": 0.965
+   },
+   "a0_pred_mas": 0.6547176356638558,
+   "a0_band_mas": [
+    0.26188705426554226,
+    2.0950964341243385
+   ],
+   "best_fit_a0_mas": 0.14000088462466317,
+   "n_transits": 76
+  },
+  "v2051oph": {
+   "verdict": "SIGNAL_NOT_MATCHING",
+   "status": "ok",
+   "S_obs": 28.10410874351947,
+   "threshold": 19.641484042102153,
+   "frac_above_observed_at_claim": {
+    "etv": 0.48,
+    "anyphase": 0.505
+   },
+   "a0_pred_mas": 0.5404661187312103,
+   "a0_band_mas": [
+    0.21618644749248409,
+    1.7294915799398731
+   ],
+   "best_fit_a0_mas": 2.736501069630149,
+   "n_transits": 65,
+   "label": "blend-suspect (not counted as a detection)"
+  },
+  "sdss1435": {
+   "verdict": "UPPER_LIMIT",
+   "status": "ok",
+   "S_obs": 2.8526403489948713,
+   "threshold": 19.59817280889192,
+   "frac_above_observed_at_claim": {
+    "etv": 0.945,
+    "anyphase": 0.925
+   },
+   "a0_pred_mas": 0.6343023043054831,
+   "a0_band_mas": [
+    0.25372092172219324,
+    2.029767373777546
+   ],
+   "best_fit_a0_mas": 0.18510178750645082,
+   "n_transits": 113
+  },
+  "uzfor_outer": {
+   "verdict": "UPPER_LIMIT",
+   "status": "ok",
+   "S_obs": 8.812801571758323,
+   "threshold": 19.90281573280379,
+   "frac_above_observed_at_claim": {
+    "etv": 0.62,
+    "anyphase": 0.595
+   },
+   "a0_pred_mas": 0.2811543009040839,
+   "a0_band_mas": [
+    0.11246172036163353,
+    0.8996937628930685
+   ],
+   "best_fit_a0_mas": 0.5927816902446732,
+   "n_transits": 128
+  },
+  "v470cam_inner": {
+   "verdict": "EXCLUDED",
+   "status": "ok",
+   "S_obs": 2.6395472825446578,
+   "threshold": 20.48296290271447,
+   "frac_above_observed_at_claim": {
+    "etv": 0.98,
+    "anyphase": 0.975
+   },
+   "a0_pred_mas": 0.11386860733551563,
+   "a0_band_mas": [
+    0.045547442934206255,
+    0.36437954347365004
+   ],
+   "best_fit_a0_mas": 0.04020457548212753,
+   "n_transits": 146
+  }
+ },
+ "expect_file": "GRADE-v2.json",
+ "mismatches": {},
+ "match": true
+}

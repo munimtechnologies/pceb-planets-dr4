@@ -1,0 +1,40 @@
+===== test_etv =====
+test_draw_orbit (test_etv.TestDraws.test_draw_orbit) ... ok
+test_exact_circular (test_etv.TestEphemerisFit.test_exact_circular) ... ok
+test_exact_eccentric (test_etv.TestEphemerisFit.test_exact_eccentric) ... ok
+test_none_without_phase (test_etv.TestEphemerisFit.test_none_without_phase) ... ok
+test_a0_pred (test_etv.TestPredictions.test_a0_pred) ... ok
+test_band (test_etv.TestPredictions.test_band) ... ok
+test_central_tp (test_etv.TestPredictions.test_central_tp) ... ok
+test_cfg_and_grid (test_etv.TestPredictions.test_cfg_and_grid) ... ok
+test_eph_basis_identity (test_etv.TestPredictions.test_eph_basis_identity) ... ok
+test_k_roundtrip (test_etv.TestPredictions.test_k_roundtrip) ... ok
+test_light_second (test_etv.TestPredictions.test_light_second) ... ok
+test_los_shape_matches_paper_forms (test_etv.TestPredictions.test_los_shape_matches_paper_forms) ... ok
+test_masses_match_papers (test_etv.TestPredictions.test_masses_match_papers) ... ok
+test_tables_consistent (test_etv.TestPredictions.test_tables_consistent) ... ok
+test_absent_rr_cae_companion_is_excluded (test_etv.TestRun.test_absent_rr_cae_companion_is_excluded) ... ok
+test_detects_claimed_de_cvn_orbit (test_etv.TestRun.test_detects_claimed_de_cvn_orbit) ... ok
+test_too_few_transits (test_etv.TestRun.test_too_few_transits) ... ok
+test_verdict_rules (test_etv.TestRun.test_verdict_rules) ... ok
+test_select_qs_vir (test_etv.TestSelect.test_select_qs_vir) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.527s
+
+OK
+===== test_etv2 =====
+test_defaults (test_etv2.TestJobArgs.test_defaults) ... ok
+test_override (test_etv2.TestJobArgs.test_override) ... ok
+test_a0_against_hand_values (test_etv2.TestPredictions.test_a0_against_hand_values) ... ok
+test_band (test_etv2.TestPredictions.test_band) ... ok
+test_k_v471tau (test_etv2.TestPredictions.test_k_v471tau) ... ok
+test_verdict_needs_validation (test_etv2.TestPredictions.test_verdict_needs_validation) ... ok
+test_register_idempotent (test_etv2.TestRegistration.test_register_idempotent) ... ok
+test_registered (test_etv2.TestRegistration.test_registered) ... ok
+test_v1_untouched (test_etv2.TestRegistration.test_v1_untouched) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

@@ -1,0 +1,48 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "grade-etv2-v1",
+ "id": "5918fe2c3852",
+ "field": "near-misses",
+ "run": "20261208T070539Z-near-misses",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-08T12:34:09.267265+00:00",
+ "finished_at": "2026-12-08T12:37:28.299140+00:00",
+ "duration_seconds": 199,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 420.0
+ },
+ "peak_memory_gb": null,
+ "network": {
+  "setup": null,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "run-01-python",
+   "cmd": "python run_grade.py /out",
+   "exit": 0,
+   "seconds": 56
+  }
+ ],
+ "out_files": [
+  "grade_v2_mechanical.json",
+  "run.log",
+  "tests.txt"
+ ],
+ "out_files_total": 3,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-01-python stderr] Cloning into '/tmp/pceb'...\n[run-01-python stdout] erved_at_claim\": {\n    \"etv\": 0.945,\n    \"anyphase\": 0.925\n   },\n   \"a0_pred_mas\": 0.6343023043054831,\n   \"a0_band_mas\": [\n    0.25372092172219324,\n    2.029767373777546\n   ],\n   \"best_fit_a0_mas\": 0.18510178750645082,\n   \"n_transits\": 113\n  },\n  \"uzfor_outer\": {\n   \"verdict\": \"UPPER_LIMIT\",\n   \"status\": \"ok\",\n   \"S_obs\": 8.812801571758323,\n   \"threshold\": 19.90281573280379,\n   \"frac_above_observed_at_claim\": {\n    \"etv\": 0.62,\n    \"anyphase\": 0.595\n   },\n   \"a0_pred_mas\": 0.2811543009040839,\n   \"a0_band_mas\": [\n    0.11246172036163353,\n    0.8996937628930685\n   ],\n   \"best_fit_a0_mas\": 0.5927816902446732,\n   \"n_transits\": 128\n  },\n  \"v470cam_inner\": {\n   \"verdict\": \"EXCLUDED\",\n   \"status\": \"ok\",\n   \"S_obs\": 2.6395472825446578,\n   \"threshold\": 20.48296290271447,\n   \"frac_above_observed_at_claim\": {\n    \"etv\": 0.98,\n    \"anyphase\": 0.975\n   },\n   \"a0_pred_mas\": 0.11386860733551563,\n   \"a0_band_mas\": [\n    0.045547442934206255,\n    0.36437954347365004\n   ],\n   \"best_fit_a0_mas\": 0.04020457548212753,\n   \"n_transits\": 146\n  }\n },\n \"expect_file\": \"GRADE-v2.json\",\n \"mismatches\": {},\n \"match\": true\n}\n2026-12-08T12:35:05Z grade_v2 exit 0 (0 = all verdicts match GRADE-v2.json, 3 = mismatch)\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261208T070539Z-near-misses\\compete\\grade-etv2)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-grade-etv2, kept for later jobs)"
+ },
+ "note": ""
+}
